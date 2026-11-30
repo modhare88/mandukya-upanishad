@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Overview — Māṇḍūkya Upaniṣad — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Overview — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Mandukya</span><span class="bl-mr lang-mr">माण्डूक्य</span></a><span>&rsaquo;</span>
+  <span class="here">Overview</span>
+</div>
+<h1><span class="bl-en lang-en">Overview — Māṇḍūkya Upaniṣad</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद — विहंगावलोकन</span></h1>
+<div class="lang-en"><div class="trans-label">English</div><p>The high-level overview of the Māṇḍūkya Upaniṣad — its place in the Veda, its commentaries, and its philosophy — as a standalone page for reading and sharing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>माण्डूक्य उपनिषदाचे उच्च-स्तरीय विहंगावलोकन — वेदातील त्याचे स्थान, त्याची भाष्यपरंपरा आणि त्याचे तत्त्वज्ञान — वाचण्यासाठी व शेअर करण्यासाठी स्वतंत्र पान म्हणून.</p></div>
+<div class="lang-en">
+<h2>About this Upaniṣad — a high-level overview</h2>
+<p><b>Māṇḍūkya Upaniṣad</b> (<span class="deva">माण्डूक्योपनिषत्</span>) is the shortest of the principal Upaniṣads — only twelve mantras — and, in the traditional judgment, the most complete in miniature. Everything in this library is an unfolding of those twelve mantras: first the mantras themselves, then Gauḍapāda's 215-verse Kārikā in four chapters. This page gives the background a reader needs before starting mantra 1. It does not replace the unit pages, where every word is glossed and every commentary is given in full.</p>
+
+<h2><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h2>
+<ul>
+<li><b>Veda:</b> Atharvaveda, by traditional assignment. It is a <b>Mukhya</b> (principal) Upaniṣad and no. 6 in the Muktikā canon of 108 Upaniṣads.</li>
+<li><b>Length:</b> 12 mantras (Upaniṣad) + 215 kārikās (Gauḍapāda) = 227 units in this library.</li>
+<li><b>Form:</b> The Upaniṣad itself is terse <b>prose</b> — short, aphoristic paragraphs, not metrical verse. The Kārikā is metrical verse commentary.</li>
+<li><b>Core teaching:</b> Om is all; this Self is Brahman (<span class="deva">अयमात्मा ब्रह्म</span>, <i>ayam ātmā brahma</i>, mantra 2); the Self has four quarters — waking, dream, deep sleep, and Turīya, the Fourth.</li>
+<li><b>Prefatory matter, not counted:</b> The śānti mantra (<i>oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ…</i>) is an invocation, not mantra 1. Likewise, Gauḍapāda's prefatory mangala verse is not Agama kārikā 1.</li>
+</ul>
+
+<h2><span class="bl-en lang-en">Where it sits in the Veda</span><span class="bl-mr lang-mr">वेदात याचे स्थान</span></h2>
+<p>The Vedic corpus is traditionally layered: <b>Saṃhitā</b> (hymns) → <b>Brāhmaṇa</b> (ritual prose) → <b>Āraṇyaka</b> (forest teachings) → <b>Upaniṣad</b> (the <i>Vedānta</i>, the “end” and goal of the Veda, concerned with knowledge rather than ritual). Upaniṣads are the <i>jñāna-kāṇḍa</i> (knowledge portion), as against the <i>karma-kāṇḍa</i> (ritual portion) that precedes them.</p>
+<p>Māṇḍūkya belongs to that final layer and is assigned to the <b>Atharvaveda</b> — the Veda whose priest in the sacrifice is the <i>Brahman</i>, and whose other principal Upaniṣads are Muṇḍaka and Praśna. Two plain qualifications matter, and this library states them rather than smoothing them over:</p>
+<ul>
+<li>Unlike Bṛhadāraṇyaka (the close of the Śatapatha Brāhmaṇa) or Chāndogya (part of its Brāhmaṇa), <b>Māṇḍūkya does not survive as a chapter embedded in a named Brāhmaṇa or Āraṇyaka</b>. It circulates as an independent text, and in the manuscript tradition it is fully incorporated in Gauḍapāda's Kārikā — it is not known as a standalone text independent of that commentary.</li>
+<li>Its name is traditionally taken from the sage or school <b>Māṇḍūkya / Māṇḍūka</b>. Paul Deussen traced it to a “half-lost school of the Ṛgveda”, connected with the scholar Hrasva Māṇḍūkeya, whose theory of semivowels is discussed in the Aitareya Āraṇyaka. So the assignment (Atharvaveda) and the school-name origin (a Ṛgvedic school) sit side by side in scholarship; neither should be presented as the whole story.</li>
+</ul>
+
+<h2>Is there a dialogue in it? Who speaks to whom?</h2>
+<p><b>No — and that is itself distinctive.</b> Unlike Kaṭha (Naciketas and Yama), Muṇḍaka (Śaunaka and Aṅgiras), or Bṛhadāraṇyaka (Gārgya and King Ajātaśatru, Yājñavalkya and Maitreyī), the Māṇḍūkya has <b>no dramatised teacher–student dialogue, no anecdote, and no ritual discussion</b>. It goes straight to its subject in declarative prose: “Om, this syllable, is all this.” The reader is addressed directly, not through characters.</p>
+<p>The dialogues <i>about</i> the text come later, and they are part of why it is famous:</p>
+<ul>
+<li><b>Muktikā Upaniṣad:</b> Rāma tells Hanumān that “the Māṇḍūkya alone is sufficient for the deliverance of the aspirant; if even then knowledge lacks, then read the ten Upaniṣads.” That recommendation — not a scene inside the Māṇḍūkya itself — is the source of its reputation as a one-text path to liberation.</li>
+<li><b>The teaching lineage:</b> Gauḍapāda → Govinda Bhagavatpāda → Śaṅkara. Śaṅkara, who commented only on the principal Upaniṣads, the Brahma Sūtras, and the Bhagavad Gītā, also commented on Gauḍapāda's Kārikā — a mark of how central the Kārikā had become.</li>
+</ul>
+
+<h2>What the twelve mantras actually say</h2>
+<ul>
+<li><b>Mantra 1 — Om is all.</b> All that was, is, and will be is Om; whatever is beyond the three divisions of time is also Om.</li>
+<li><b>Mantra 2 — The great saying.</b> “All this is Brahman; this Self is Brahman” — <i>ayam ātmā brahma</i>, one of the four Mahāvākyas. That Self is then said to have four quarters (<i>pādas</i>).</li>
+<li><b>Mantras 3–5 — The three familiar states.</b> Waking (<i>Viśva / Vaiśvānara</i>, outward-knowing, enjoying the gross, seven limbs and nineteen mouths); dream (<i>Taijasa</i>, inward-knowing, enjoying the subtle); deep sleep (<i>Prājña</i>, a mass of consciousness, enjoying bliss, lord of all and source of all).</li>
+<li><b>Mantra 6 — The turn.</b> Prājña as Īśvara, the source from which beings come and into which they dissolve — and the bridge to Gauḍapāda's Agama kārikās 1–9.</li>
+<li><b>Mantra 7 — Turīya, the Fourth.</b> Defined almost entirely negatively: neither inward- nor outward-knowing, neither knowing nor non-knowing, unseen, ungraspable, without mark, unthinkable — and then positively: the cessation of multiplicity, peaceful, auspicious, non-dual. This, the text says, is the Self to be discerned.</li>
+<li><b>Mantras 8–12 — Om, letter by letter.</b> A = Viśva, U = Taijasa, M = Prājña, each justified by an etymology (<i>āpti</i> “obtaining”, <i>utkarṣa</i> “exaltation”, <i>miti</i> “measuring / dissolution”); the measureless Fourth is the soundless silence after Om. Knowing Om this way, the text says, one becomes the Self.</li>
+</ul>
+
+<h2><span class="bl-en lang-en">Why it counts as a core Upaniṣad</span><span class="bl-mr lang-mr">हे मुख्य उपनिषद का गणले जाते</span></h2>
+<ul>
+<li><b>Shortest, yet complete.</b> In twelve paragraphs it maps the whole of conscious experience and identifies it with Brahman — no other principal Upaniṣad does so much in so little.</li>
+<li><b>Traditionally sufficient on its own.</b> The Muktikā recommendation above; Śaṅkara's tradition treats Māṇḍūkya with Kārikā as enough for liberation through knowledge (<i>jñāna</i>), not through gradual ritual.</li>
+<li><b>The foundation of systematic Advaita.</b> Gauḍapāda's Kārikā is the earliest known systematic exposition of Advaita Vedānta, and Śaṅkara's Advaita is built on it.</li>
+<li><b>A pan-Vedāntic test case.</b> Advaita, Viśiṣṭādvaita, and Dvaita all commented on it, because the same twelve mantras force each school to state plainly what “this Self is Brahman” means — identity, qualified identity, or theistic distinction. Mantra 7 (Turīya) is the classic case where the schools diverge.</li>
+<li><b>A living bridge to the study of consciousness.</b> Its four-state analysis — waking, dream, deep sleep, and the witness underlying all three — is still cited in discussions of consciousness, sleep, and meditation, because it starts from experience everyone has every day, not from cosmology.</li>
+</ul>
+
+<h2>Gauḍapāda's Kārikā — the four chapters in this library</h2>
+<ul>
+<li><b>Āgama Prakaraṇa (29)</b> — “based on scripture”: the only mantra-by-mantra chapter. It consolidates the three quarters, surveys rival creation theories, separates Prājña from Turīya, and turns Om into a meditation leading to the partless Fourth. Interwoven as 1–9 after mantra 6, 10–18 after mantra 7, 19–23 after mantra 11, 24–29 after mantra 12.</li>
+<li><b>Vaitathya Prakaraṇa (38)</b> — “unreality”: dream objects are admittedly unreal though vivid; waking objects share the same marks (perceived, beginning and ending, imagined by mind); the Self alone, imagining by its own māyā, is real. Rope-snake, dream, magic, and sky-city are its master images.</li>
+<li><b>Advaita Prakaraṇa (48)</b> — non-duality by reason: the jīva is neither a modification nor a part of Ātman, as space in pots is not divided by pots; nothing is ever born (<i>ajāta-vāda</i>); duality is the mind's vibration and ceases when mind ceases to divide.</li>
+<li><b>Alātaśānti Prakaraṇa (100)</b> — “quenching of the firebrand”: every theory of origination is refuted; duality is like the illusory circle of a whirling firebrand, which was never a thing; liberation is <i>asparśa-yoga</i>, the yoga of no contact, in which mind touches nothing and is recognised as Brahman. See the plain note on this section in the library index — its text and glosses carry a caveat the other sections do not.</li>
+</ul>
+
+<h2>Major commentaries — what is counted, and what is not</h2>
+<p>There is no single canonical count of “the commentaries” on Māṇḍūkya, because a Kārikā, a Bhāṣya, a Ṭīkā, a school commentary, and a modern translation are different kinds of work. This library therefore distinguishes three groups plainly:</p>
+<ul>
+<li><b>Represented per unit in this library (classical):</b> Gauḍapāda's Kārikā itself; Śaṅkara's Bhāṣya on the Upaniṣad <i>and</i> on the Kārikā; Ānandagiri's Ṭīkā on Śaṅkara passage by passage; Mādhva's (Dvaita) commentary on the Upaniṣad; Raṅga Rāmānuja's <i>Prakāśikā</i> (Viśiṣṭādvaita) on the Upaniṣad. Per mantra that is five voices; per kārikā it is Śaṅkara alone (Āgama, Advaita) or Śaṅkara + Ānandagiri (Vaitathya, Alātaśānti) — 413 classical commentaries in total across the 227 units.</li>
+<li><b>Attested in print, not yet represented per unit here:</b> the other four Melkote Viśiṣṭādvaita commentaries — Bharadvāja Rāmānuja's <i>Pratipadārthadīpikā</i>, Kūra Nārāyaṇa's Bhāṣya, Rāmānandamuni's <i>Ānanda Bhāṣya</i>, and Gopālanandayogi's <i>Subodhinī</i> (14th–18th centuries) — and, where attested, the Śuddhādvaita treatment. Their whole-text existence is attested; distinct per-mantra readings were not verified for this library, so they are named here and not invented per unit.</li>
+<li><b>Modern translations and expositions, represented in the study site:</b> Gambhirānanda, Nikhilānanda, Chinmayananda, Kṛṣṇānanda, and others. These are translations and modern expositions, labelled as such on the unit pages, never presented as a second independent Śaṅkara voice. (For the video series, modern voices are dropped by a separate user decision; the study site keeps them.)</li>
+</ul>
+
+<h2>Language, format, and linguistic character</h2>
+<ul>
+<li><b>Prose, not metre.</b> The twelve mantras are short prose paragraphs — terse, aphoristic, almost formulaic. There is no single Vedic metre to scan them in, and no refrain or dialogue frame to carry the reader.</li>
+<li><b>Fourfold structure, repeated.</b> The same fourfold pattern recurs at every level: four divisions of time, four quarters of the Self, four measures of Om, four etymologies. The structure is the argument — each “fourth” both completes and transcends the three before it.</li>
+<li><b>Negative definition.</b> Turīya is described by what it is not (<i>adṛṣṭam, avyavahāryam, agrāhyam, alakṣaṇam, acintyam</i> — unseen, unusable in ordinary transaction, ungraspable, without mark, unthinkable) before any positive word (<i>śāntam, śivam, advaitam</i> — peaceful, auspicious, non-dual). That negative method is itself a linguistic signature, shared in vocabulary with much-debated parallels in Buddhist literature — a scholarly debate, not a settled borrowing, and the Upaniṣad's own conclusion (a permanent, underlying Self) is the opposite of the Buddhist no-self doctrine.</li>
+<li><b>Compact Sanskrit, wide commentary.</b> Because the text says so little, every word bears weight — which is why this library glosses every unique word, particles included, and why the commentary tradition is so large relative to the text's size.</li>
+</ul>
+
+<h2>Philosophy and spiritual practice, in brief</h2>
+<p>Philosophically, the Upaniṣad asserts identity: the experiencer in waking, dream, and deep sleep is one Self, and that Self is Brahman, the whole. Gauḍapāda extends this into <b>ajāta-vāda</b> (non-origination: nothing is ever truly born, so bondage and liberation are not events in time) and <b>asparśa-yoga</b> (the mind that contacts nothing is Brahman). The world is not denied as experience — dream, waking, and deep sleep are all experienced — but its duality is shown to be imagined by the mind, as a rope is mistaken for a snake or a whirling firebrand for a circle of fire.</p>
+<p>Spiritually, the practice the text itself offers is <b>meditation on Om</b> and <b>inquiry into one's own consciousness</b>: notice the knower that persists across waking, dream, and deep sleep, and recognise Turīya not as a future state to be produced but as the ground already present. No ritual, sacrifice, or external observance is prescribed in the twelve mantras. Liberation, in this tradition, is recognition (<i>jñāna</i>), not acquisition.</p>
+
+<h2>Chronology and open scholarly questions — stated, not settled</h2>
+<ul>
+<li><b>Dating is contested.</b> Some scholars (Nakamura, Olivelle, King) place the Upaniṣad in the early centuries CE; others (Mahony, Phillips, Ranade) place it in the late 5th–early 4th centuries BCE, among the last group of ancient principal Upaniṣads. This library does not choose between them.</li>
+<li><b>Buddhist parallels are debated.</b> Shared vocabulary (<i>prapañcopaśama</i> and others) is real; whether it shows influence in either direction, or a shared older idiom, is contested. What is not in doubt is the doctrinal difference: Māṇḍūkya and Gauḍapāda affirm an eternal Self; Buddhist schools affirm no-self.</li>
+<li><b>Authorship is unknown.</b> No author is named in the text. The suggestion that Gauḍapāda himself authored the Upaniṣad has no historical or textual evidence; he is its earliest known systematic commentator, not its presumed author.</li>
+</ul>
+
+<h2>How to read this library</h2>
+<p>Start with the twelve mantras in order — they are short, and the whole map is in them. Then read Āgama alongside its mantras (the cross-links on each page do this for you), then Vaitathya, Advaita, and Alātaśānti in order. Each unit page gives Devanagari and IAST, sandhi-vigraha, every word glossed, English and Marathi translations, spiritual meaning, and the commentaries verified for that unit. The Alātaśānti plain note applies to that section only.</p>
+
+</div><div class="lang-mr"><div class="trans-label">मराठी</div>
+<h2>या उपनिषदाविषयी — एक उच्चस्तरीय आढावा</h2>
+<p><b>Māṇḍūkya Upaniṣad</b> (<span class="deva">माण्डूक्योपनिषत्</span>) हे मुख्य उपनिषदांपैकी सर्वांत छोटे आहे — अवघे बारा मंत्र — आणि, पारंपरिक मतानुसार, लघुरूपात सर्वांत परिपूर्ण आहे. या लायब्ररीतील सर्व काही त्या बारा मंत्रांचेच विस्ताररूप आहे: आधी मंत्र स्वतः, मग गौडपादांची चार प्रकरणांत विभागलेली 215 श्लोकांची कारिका. मंत्र 1 सुरू करण्यापूर्वी वाचकाला आवश्यक असलेली पार्श्वभूमी हे पान देते. हे पान एकक-पानांची जागा घेत नाही; तिथे प्रत्येक शब्दाचा अर्थ दिला आहे आणि प्रत्येक भाष्य पूर्ण दिले आहे.</p>
+
+<h2>एका दृष्टिक्षेपात</h2>
+<ul>
+<li><b>वेद:</b> अथर्ववेद, पारंपरिक मान्यतेनुसार. हे <b>मुख्य</b> (principal) उपनिषद आहे आणि 108 उपनिषदांच्या मुक्तिका यादीत याचा क्रमांक 6 आहे.</li>
+<li><b>लांबी:</b> 12 मंत्र (उपनिषद) + 215 कारिका (गौडपाद) = या लायब्ररीत 227 एकके.</li>
+<li><b>स्वरूप:</b> उपनिषद स्वतः संक्षिप्त <b>गद्य</b> आहे — छोटी, सूत्रमय परिच्छेद-रूपे, छंदोबद्ध पद्य नव्हे. कारिका हे छंदोबद्ध पद्य-भाष्य आहे.</li>
+<li><b>मुख्य शिकवण:</b> ॐ हेच सर्व आहे; हा आत्मा ब्रह्म आहे (<span class="deva">अयमात्मा ब्रह्म</span>, <i>ayam ātmā brahma</i>, मंत्र 2); आत्म्याचे चार पाद आहेत — जागृत, स्वप्न, गाढ झोप, आणि तुरीय, म्हणजे चौथा.</li>
+<li><b>प्रास्ताविक भाग, मोजणीत नाही:</b> शान्तिमंत्र (<i>oṃ bhadraṃ karṇebhiḥ śṛṇuyāma devāḥ…</i>) हे आवाहन आहे, मंत्र 1 नव्हे. त्याचप्रमाणे, गौडपादांचा प्रास्ताविक मंगलश्लोक हा आगम कारिका 1 नव्हे.</li>
+</ul>
+
+<h2>वेदामध्ये याचे स्थान</h2>
+<p>वैदिक वाङ्मय पारंपरिकरीत्या स्तरित आहे: <b>संहिता</b> (सूक्ते) → <b>ब्राह्मण</b> (कर्मकांडात्मक गद्य) → <b>आरण्यक</b> (वनातील शिकवण) → <b>उपनिषद</b> (म्हणजे <i>Vedānta</i>, वेदाचा “शेवट” आणि ध्येय, कर्मकांडापेक्षा ज्ञानाशी संबंधित). उपनिषदे म्हणजे <i>jñāna-kāṇḍa</i> (ज्ञानभाग), त्यांच्या आधी येणाऱ्या <i>karma-kāṇḍa</i> (कर्मभाग) च्या विरुद्ध.</p>
+<p>मांडूक्य हा त्या शेवटच्या स्तराचा भाग असून तो <b>अथर्ववेदाला</b> जोडला जातो — तो वेद ज्याचा यज्ञातील पुरोहित <i>Brahman</i> असतो, आणि ज्याची इतर मुख्य उपनिषदे मुण्डक आणि प्रश्न आहेत. दोन स्पष्ट पात्रता महत्त्वाच्या आहेत, आणि ही लायब्ररी त्या तशाच मांडते, त्यावर मुलामा देत नाही:</p>
+<ul>
+<li>बृहदारण्यक (शतपथ ब्राह्मणाचा शेवट) किंवा छान्दोग्य (त्याच्या ब्राह्मणाचा भाग) यांच्याप्रमाणे नव्हे — <b>मांडूक्य हे एखाद्या नामनिर्दिष्ट ब्राह्मणात किंवा आरण्यकात अंतर्भूत असलेला अध्याय म्हणून टिकलेले नाही</b>. ते स्वतंत्र ग्रंथ म्हणून प्रसारित होते, आणि हस्तलिखित परंपरेत ते गौडपादांच्या कारिकेत पूर्णपणे समाविष्ट आहे — त्या कारिकेशिवाय स्वतंत्र ग्रंथ म्हणून ते ज्ञात नाही.</li>
+<li>याचे नाव पारंपरिकरीत्या <b>मांडूक्य / मांडूक</b> या ऋषी किंवा संप्रदायावरून घेतलेले मानले जाते. Paul Deussen यांनी याचा संबंध “ऋग्वेदाच्या अर्ध-लुप्त संप्रदायाशी” जोडला, जो विद्वान ह्रस्व मांडूकेय यांच्याशी निगडित आहे, ज्यांच्या अर्धस्वरांच्या सिद्धान्ताची चर्चा ऐतरेय आरण्यकात आहे. म्हणून जोडणी (अथर्ववेद) आणि संप्रदाय-नावाचे मूळ (ऋग्वेदीय संप्रदाय) या दोन्ही गोष्टी विद्वत्तेत शेजारी-शेजारी राहतात; कोणतीही एक संपूर्ण कथा म्हणून मांडू नये.</li>
+</ul>
+
+<h2>यात संवाद आहे का? कोण कोणाशी बोलतो?</h2>
+<p><b>नाही — आणि हेच याचे वैशिष्ट्य आहे.</b> कठ (नचिकेतस आणि यम), मुण्डक (शौनक आणि अंगिरस), किंवा बृहदारण्यक (गार्ग्य आणि राजा अजातशत्रू, याज्ञवल्क्य आणि मैत्रेयी) यांच्याप्रमाणे, मांडूक्यात <b>नाट्यमय गुरू–शिष्य संवाद नाही, कथा नाही, आणि कर्मकांडाची चर्चाही नाही</b>. ते निवेदनात्मक गद्यात थेट आपल्या विषयाकडे जाते: “ॐ, हे अक्षर, म्हणजेच हे सर्व आहे.” वाचकाला पात्रांमार्फत नव्हे, थेट संबोधले जाते.</p>
+<p>या ग्रंथाच्या <i>विषयीचे</i> संवाद नंतर येतात, आणि ते त्याच्या प्रसिद्धीचे एक कारण आहेत:</p>
+<ul>
+<li><b>मुक्तिकोपनिषद:</b> राम हनुमंताला सांगतात की “साधकाच्या मुक्तीसाठी मांडूक्य एकटेच पुरेसे आहे; तरीही ज्ञान अपुरे राहिले तर दहा उपनिषदे वाचावीत.” ती शिफारस — मांडूक्याच्या आतले दृश्य नव्हे — हेच त्याच्या एकच-ग्रंथ मुक्तिमार्ग म्हणून असलेल्या कीर्तीचे मूळ आहे.</li>
+<li><b>शिकवणीची परंपरा:</b> गौडपाद → गोविंद भगवत्पाद → शंकराचार्य. शंकराचार्यांनी, ज्यांनी फक्त मुख्य उपनिषदे, ब्रह्मसूत्रे आणि भगवद्गीता यांवरच भाष्य केले, गौडपादांच्या कारिकेवरही भाष्य केले — कारिका किती केंद्रस्थानी आली होती याचे हे लक्षण आहे.</li>
+</ul>
+
+<h2>बारा मंत्र प्रत्यक्षात काय सांगतात</h2>
+<ul>
+<li><b>मंत्र 1 — ॐ हेच सर्व आहे.</b> जे होते, जे आहे आणि जे असेल ते सर्व ॐ आहे; काळाच्या तीन विभागांच्या पलीकडे जे काही आहे तेही ॐ आहे.</li>
+<li><b>मंत्र 2 — महावाक्य.</b> “हे सर्व ब्रह्म आहे; हा आत्मा ब्रह्म आहे” — <i>ayam ātmā brahma</i>, चार महावाक्यांपैकी एक. त्या आत्म्याचे मग चार पाद (<i>pādas</i>) असल्याचे सांगितले आहे.</li>
+<li><b>मंत्र 3–5 — तीन परिचित अवस्था.</b> जागृत (<i>Viśva / Vaiśvānara</i>, बाह्य-ज्ञानी, स्थूलाचा उपभोग घेणारा, सात अंगे आणि एकोणीस मुखे); स्वप्न (<i>Taijasa</i>, अंतः-ज्ञानी, सूक्ष्माचा उपभोग घेणारा); गाढ झोप (<i>Prājña</i>, चैतन्याचा घनसमूह, आनंदाचा उपभोग घेणारा, सर्वांचा स्वामी आणि सर्वांचे मूळ).</li>
+<li><b>मंत्र 6 — वळण.</b> प्राज्ञ म्हणजेच ईश्वर, ज्याच्यापासून प्राणी येतात आणि ज्याच्यात ते विलीन होतात — आणि गौडपादांच्या आगम कारिका 1–9 कडे नेणारा पूल.</li>
+<li><b>मंत्र 7 — तुरीय, चौथा.</b> जवळजवळ पूर्णपणे नकारार्थी पद्धतीने व्याख्यिलेला: अंतः-ज्ञानीही नाही, बाह्य-ज्ञानीही नाही, ज्ञानीही नाही, अज्ञानीही नाही, अदृश्य, अग्राह्य, चिन्हरहित, अचिंत्य — आणि मग सकारात्मकरीत्या: प्रपंचाचा उपशम, शांत, शिव, अद्वैत. हाच, ग्रंथ म्हणतो, ओळखावयाचा आत्मा आहे.</li>
+<li><b>मंत्र 8–12 — ॐ, अक्षरशः.</b> A = Viśva, U = Taijasa, M = Prājña, प्रत्येकाचे समर्थन एका व्युत्पत्तीने (<i>āpti</i> “प्राप्ती”, <i>utkarṣa</i> “उत्कर्ष”, <i>miti</i> “मापन / विलय”); अमात्र चौथा म्हणजे ॐ नंतरची निःशब्द शांतता. ॐ अशा प्रकारे जाणल्यावर, ग्रंथ म्हणतो, मनुष्य आत्माच होतो.</li>
+</ul>
+
+<h2>हे मुख्य उपनिषद का गणले जाते</h2>
+<ul>
+<li><b>सर्वांत छोटे, तरी परिपूर्ण.</b> बारा परिच्छेदांत ते चैतन्य-अनुभवाचा संपूर्ण नकाशा मांडते आणि तो ब्रह्माशी एकरूप असल्याचे सांगते — इतर कोणतेही मुख्य उपनिषद इतक्या कमी शब्दांत इतके करत नाही.</li>
+<li><b>पारंपरिकरीत्या स्वतःहून पुरेसे.</b> वरील मुक्तिकेची शिफारस; शंकराचार्यांची परंपरा मांडूक्य व कारिका हे ज्ञानाने (<i>jñāna</i>) मुक्तीसाठी पुरेसे मानते, क्रमाक्रमाने होणाऱ्या कर्मकांडाने नव्हे.</li>
+<li><b>पद्धतशीर अद्वैताचा पाया.</b> गौडपादांची कारिका हे अद्वैत वेदान्ताचे सर्वांत जुने ज्ञात पद्धतशीर विवेचन आहे, आणि शंकराचार्यांचे अद्वैत त्यावरच उभे आहे.</li>
+<li><b>सर्व-वेदान्ती कसोटी.</b> अद्वैत, विशिष्टाद्वैत आणि द्वैत या सर्वांनी यावर भाष्य केले, कारण तेच बारा मंत्र प्रत्येक संप्रदायाला “हा आत्मा ब्रह्म आहे” याचा अर्थ — एकात्मता, सविशेष एकात्मता, किंवा ईश्वरवादी भेद — स्पष्टपणे मांडण्यास भाग पाडतात. मंत्र 7 (तुरीय) हे संप्रदाय वेगळे पडतात ते प्रसिद्ध उदाहरण आहे.</li>
+<li><b>चैतन्याच्या अभ्यासाकडे नेणारा जिवंत पूल.</b> याचे चार-अवस्थांचे विश्लेषण — जागृत, स्वप्न, गाढ झोप, आणि तिघांच्याही मुळाशी असलेला साक्षी — अजूनही चैतन्य, झोप आणि ध्यान यांच्या चर्चांत उद्धृत केले जाते, कारण ते प्रत्येकाला रोज येणाऱ्या अनुभवापासून सुरू होते, विश्वरचनेपासून नव्हे.</li>
+</ul>
+
+<h2>गौडपादांची कारिका — या लायब्ररीतील चार प्रकरणे</h2>
+<ul>
+<li><b>Āgama Prakaraṇa (29)</b> — “शास्त्रावर आधारित”: एकमेव मंत्रशः प्रकरण. ते तीन पादांना एकत्र घट्ट करते, प्रतिस्पर्धी सृष्टी-सिद्धान्तांचा आढावा घेते, प्राज्ञाला तुरीयापासून वेगळे करते, आणि ॐ ला अमात्र चौथ्याकडे नेणाऱ्या ध्यानात रूपांतरित करते. मंत्र 6 नंतर 1–9, मंत्र 7 नंतर 10–18, मंत्र 11 नंतर 19–23, मंत्र 12 नंतर 24–29 अशा विणलेल्या आहेत.</li>
+<li><b>Vaitathya Prakaraṇa (38)</b> — “असत्यता”: स्वप्नातील वस्तू स्पष्ट दिसत असूनही असत्य असल्याचे मान्य आहे; जागृतीतील वस्तूंमध्येही तीच लक्षणे आहेत (दिसणाऱ्या, सुरुवात व शेवट असलेल्या, मनाने कल्पिलेल्या); केवळ आत्मा, स्वतःच्या मायेने कल्पना करणारा, सत्य आहे. दोर-साप, स्वप्न, जादू आणि आकाश-नगरी ही याची प्रमुख उदाहरणे आहेत.</li>
+<li><b>Advaita Prakaraṇa (48)</b> — युक्तीने अद्वैत: जीव हा आत्म्याचा विकारही नाही आणि भागही नाही, जसे घटांतील आकाश घटांमुळे विभागले जात नाही; काहीही कधीही जन्मत नाही (<i>ajāta-vāda</i>); द्वैत हे मनाचे स्पंदन आहे आणि मन विभागणे थांबवते तेव्हा ते थांबते.</li>
+<li><b>Alātaśānti Prakaraṇa (100)</b> — “अलाताचा उपशम”: उत्पत्तीचा प्रत्येक सिद्धान्त खंडित केला आहे; द्वैत हे फिरणाऱ्या अलाताच्या भ्रामक वर्तुळासारखे आहे, जे कधीही वस्तू नव्हते; मुक्ती म्हणजे <i>asparśa-yoga</i>, स्पर्शरहित योग, ज्यात मन कशालाही स्पर्श करत नाही आणि ब्रह्म म्हणून ओळखले जाते. या विभागाविषयीची स्पष्ट टीप लायब्ररीच्या मुख्य पानावर (library index) पहा — याचा मजकूर आणि अर्थ-टीपा यांना इतर विभागांना नसलेली पात्रता-सूचना आहे.</li>
+</ul>
+
+<h2>प्रमुख भाष्ये — काय गणले जाते आणि काय नाही</h2>
+<p>मांडूक्यावरील “भाष्यांची” एकच प्रमाणभूत संख्या नाही, कारण कारिका, भाष्य, टीका, संप्रदायाचे भाष्य आणि आधुनिक अनुवाद ही वेगवेगळ्या प्रकारची कामे आहेत. म्हणून ही लायब्ररी तीन गट स्पष्टपणे वेगळे करते:</p>
+<ul>
+<li><b>या लायब्ररीत प्रत्येक एककावर दिलेली (शास्त्रीय):</b> गौडपादांची कारिका स्वतः; शंकराचार्यांचे उपनिषदावरील <i>आणि</i> कारिकेवरील भाष्य; शंकराचार्यांच्या भाष्यावर परिच्छेदशः आनंदगिरींची टीका; माध्वांचे (द्वैत) उपनिषदावरील भाष्य; रंग रामानुजांची <i>Prakāśikā</i> (विशिष्टाद्वैत) उपनिषदावर. प्रत्येक मंत्रावर म्हणजे पाच आवाज; प्रत्येक कारिकेवर म्हणजे शंकराचार्य एकटे (आगम, अद्वैत) किंवा शंकराचार्य + आनंदगिरी (वैतथ्य, अलातशांती) — 227 एककांत एकूण 413 शास्त्रीय भाष्ये.</li>
+<li><b>मुद्रित स्वरूपात प्रमाणित, पण येथे प्रत्येक एककावर दिलेली नाहीत:</b> इतर चार मेलकोटे विशिष्टाद्वैत भाष्ये — भारद्वाज रामानुजांची <i>Pratipadārthadīpikā</i>, कूर नारायणांचे भाष्य, रामानंदमुनींचे <i>Ānanda Bhāṣya</i>, आणि गोपाळानंदयोगींची <i>Subodhinī</i> (इ.स. 14वे ते 18वे शतक) — आणि, जिथे प्रमाणित आहे तिथे, शुद्धाद्वैत विवेचन. त्यांचे संपूर्ण-ग्रंथ अस्तित्व प्रमाणित आहे; या लायब्ररीसाठी प्रत्येक मंत्रानुसार वेगळी विवेचने तपासली गेली नाहीत, म्हणून ती येथे नावाने दिली आहेत आणि प्रत्येक एककावर रचलेली नाहीत.</li>
+<li><b>आधुनिक अनुवाद आणि विवेचने, अभ्यास-साइटवर दिलेली:</b> गंभीरानंद, निखिलानंद, चिन्मयानंद, कृष्णानंद आणि इतर. हे अनुवाद आणि आधुनिक विवेचने आहेत, एकक-पानांवर तशीच नोंदवलेली, कधीही दुसरा स्वतंत्र शंकर-आवाज म्हणून मांडलेली नाहीत. (व्हिडिओ मालिकेसाठी, आधुनिक आवाज वेगळ्या वापरकर्ता-निर्णयाने वगळले आहेत; अभ्यास-साइट ते ठेवते.)</li>
+</ul>
+
+<h2>भाषा, रचना आणि भाषिक स्वरूप</h2>
+<ul>
+<li><b>गद्य, छंद नव्हे.</b> बारा मंत्र हे छोटे गद्य परिच्छेद आहेत — संक्षिप्त, सूत्रमय, जवळजवळ सूत्रबद्ध. त्यांना मोजण्यासाठी एकच वैदिक छंद नाही, आणि वाचकाला पुढे नेण्यासाठी पुनरावृत्ती किंवा संवाद-रचनाही नाही.</li>
+<li><b>चारपट रचना, पुनरावृत्त.</b> तीच चारपट आकृती प्रत्येक स्तरावर पुन्हा येते: काळाचे चार विभाग, आत्म्याचे चार पाद, ॐ ची चार मात्रा, चार व्युत्पत्ती. रचनाच युक्तिवाद आहे — प्रत्येक “चौथा” आधीच्या तिघांना पूर्णही करतो आणि त्यांच्या पलीकडेही जातो.</li>
+<li><b>नकारात्मक व्याख्या.</b> तुरीयाचे वर्णन, कोणताही सकारात्मक शब्द येण्याआधी, ते काय नाही याने केले आहे (<i>adṛṣṭam, avyavahāryam, agrāhyam, alakṣaṇam, acintyam</i> — अदृश्य, सामान्य व्यवहारात अनुपयोगी, अग्राह्य, चिन्हरहित, अचिंत्य), आणि मगच सकारात्मक शब्द येतात (<i>śāntam, śivam, advaitam</i> — शांत, कल्याणमय, अद्वैत). ती नकारात्मक पद्धत हेच एक भाषिक लक्षण आहे, ज्याची शब्दसंपदा बौद्ध साहित्यातील खूप चर्चिल्या गेलेल्या समांतरांशी जुळते — हा विद्वत्तापूर्ण वाद आहे, ठरलेले उसने-घेणे नव्हे, आणि उपनिषदाचा स्वतःचा निष्कर्ष (कायमस्वरूपी, अंतर्निहित आत्मा) हा बौद्ध अनात्म-सिद्धान्ताच्या उलट आहे.</li>
+<li><b>संक्षिप्त संस्कृत, विस्तृत भाष्य.</b> ग्रंथ इतके कमी सांगतो म्हणून प्रत्येक शब्दाला वजन आहे — म्हणूनच ही लायब्ररी प्रत्येक वेगळा शब्द, निपात धरून, अर्थासह देते, आणि म्हणूनच ग्रंथाच्या आकाराच्या तुलनेत भाष्य-परंपरा इतकी मोठी आहे.</li>
+</ul>
+
+<h2>तत्त्वज्ञान आणि साधना, थोडक्यात</h2>
+<p>तत्त्वज्ञानतः, उपनिषद एकात्मता प्रतिपादते: जागृती, स्वप्न आणि गाढ झोप यांतील अनुभव घेणारा एकच आत्मा आहे, आणि तो आत्मा म्हणजे ब्रह्म, संपूर्ण. गौडपाद हे पुढे नेतात <b>अजातवादात</b> (काहीही खरोखर कधीही जन्मत नाही, म्हणून बंधन आणि मुक्ती या काळातील घटना नाहीत) आणि <b>अस्पर्शयोगात</b> (जे मन कशालाही स्पर्श करत नाही तेच ब्रह्म). जगाचा अनुभव म्हणून इन्कार केला जात नाही — स्वप्न, जागृती आणि गाढ झोप हे सर्व अनुभवले जातात — पण त्याचे द्वैत मनाने कल्पिलेले असल्याचे दाखवले जाते, जसे दोर साप म्हणून घेतला जातो किंवा फिरता अलात अग्नीचे वर्तुळ म्हणून.</p>
+<p>आध्यात्मिकतः, ग्रंथ स्वतः जी साधना देतो ती म्हणजे <b>ॐ वरील ध्यान</b> आणि <b>स्वतःच्या चैतन्याची चौकशी</b>: जागृती, स्वप्न आणि गाढ झोप यांत टिकून राहणाऱ्या ज्ञात्याकडे लक्ष द्या, आणि तुरीयाला उत्पन्न करावयाची भावी अवस्था म्हणून नव्हे, तर आधीपासूनच उपस्थित असलेला पाया म्हणून ओळखा. बारा मंत्रांत कोणताही विधी, यज्ञ किंवा बाह्य आचरण सांगितलेले नाही. या परंपरेत मुक्ती म्हणजे ओळख (<i>jñāna</i>), प्राप्ती नव्हे.</p>
+
+<h2>कालक्रम आणि खुले विद्वत्तापूर्ण प्रश्न — मांडलेले, न मिटलेले</h2>
+<ul>
+<li><b>कालनिर्णय वादग्रस्त आहे.</b> काही विद्वान (Nakamura, Olivelle, King) उपनिषदाचा काळ इ.स.च्या सुरुवातीच्या शतकांत ठेवतात; इतर (Mahony, Phillips, Ranade) ते इ.स.पू. 5व्या शतकाच्या उत्तरार्धात–4थ्या शतकाच्या पूर्वार्धात, प्राचीन मुख्य उपनिषदांच्या शेवटच्या गटात ठेवतात. ही लायब्ररी त्यांच्यापैकी कोणाचीही निवड करत नाही.</li>
+<li><b>बौद्ध समांतरे वादग्रस्त आहेत.</b> सामायिक शब्दसंपदा (<i>prapañcopaśama</i> आणि इतर) खरी आहे; ती कोणत्याही दिशेने प्रभाव दर्शवते की जुनी सामायिक भाषाशैली, हे वादग्रस्त आहे. ज्यात शंका नाही ते म्हणजे तात्त्विक भेद: मांडूक्य आणि गौडपाद शाश्वत आत्म्याचे प्रतिपादन करतात; बौद्ध संप्रदाय अनात्म्याचे प्रतिपादन करतात.</li>
+<li><b>कर्तृत्व अज्ञात आहे.</b> ग्रंथात कोणत्याही लेखकाचे नाव नाही. गौडपाद यांनीच उपनिषद रचले या सूचनेला कोणताही ऐतिहासिक किंवा पाठ्य पुरावा नाही; ते त्याचे सर्वांत जुने ज्ञात पद्धतशीर भाष्यकार आहेत, त्याचे गृहीत लेखक नव्हेत.</li>
+</ul>
+
+<h2>ही लायब्ररी कशी वाचावी</h2>
+<p>बारा मंत्रांनी क्रमाने सुरुवात करा — ते छोटे आहेत, आणि संपूर्ण नकाशा त्यांतच आहे. मग आगम त्याच्या मंत्रांसोबत वाचा (प्रत्येक पानावरील परस्पर-दुवे हे तुमच्यासाठी करतात), मग वैतथ्य, अद्वैत आणि अलातशांती क्रमाने. प्रत्येक एकक-पान देवनागरी आणि IAST, संधी-विग्रह, प्रत्येक शब्दाचा अर्थ, इंग्रजी आणि मराठी अनुवाद, आध्यात्मिक अर्थ, आणि त्या एककासाठी तपासलेली भाष्ये देते. अलातशांतीची स्पष्ट टीप फक्त त्या विभागाला लागू होते.</p>
+
+</div>
+<div class="pagenav"><a href="index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div>Library index — sections and units</div></a><a class="next" href="upanishad/index.html"><div class="lbl">Start reading &rarr;</div><div>Māṇḍūkya Upaniṣad — 12 mantras</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

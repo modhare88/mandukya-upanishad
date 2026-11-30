@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karika 4.8 — Alātaśānti Prakaraṇa: “स्वभावेनामृतो यस्य धर्मो गच्छति मर्त्यताम् ।” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Karika 4.8 — Alātaśānti Prakaraṇa</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Alātaśānti Prakaraṇa</a><span>&rsaquo;</span>
+  <span class="here">Karika 4.8</span>
+</div>
+<h1>Karika 4.8</h1>
+<div class="recnote lang-en"><b>Note.</b> Plain note on this section. The Alatasanti Prakarana text here was reconstructed from published translations and widely quoted verses, not checked line by line against a single printed Devanagari edition (verbatim checks exist only for verses 57 and 94-100). About half of its word glosses (618 of 1,233) are generic fallback glosses, and its commentaries are faithful paraphrase summaries grouped by argument, not verbatim per-karika citations. Please spot-check against the Gambhirananda or Nikhilananda printed edition before relying on a single Alatasanti reading. The other four sections do not carry this caveat.</div><div class="recnote lang-mr"><b>नोंद.</b> या विभागाबद्दल साधी नोंद. येथील अलातशान्ति प्रकरणाचा मजकूर प्रकाशित भाषांतरांवरून आणि सर्वत्र उद्धृत होणाऱ्या श्लोकांवरून पुनर्रचित केला आहे, एकाच छापील देवनागरी आवृत्तीशी ओळीगणिक पडताळलेला नाही (शब्दशः पडताळणी केवळ श्लोक 57 आणि 94–100 साठीच आहे). त्यातील निम्म्या शब्दांचे अर्थ (1,233 पैकी 618) सामान्य पर्यायी अर्थ आहेत, आणि त्यातील टीका म्हणजे युक्तिवादानुसार गट केलेले विश्वासू सारांश आहेत, प्रत्येक कारिकेचे शब्दशः उद्धरण नव्हे. अलातशान्तीतील एकाच वाचनावर विसंबून राहण्यापूर्वी गंभीरानंद किंवा निखिलानंद यांच्या छापील आवृत्तीशी तपासून पाहा. इतर चार विभागांना ही अट लागू नाही.</div>
+<p class="meta">Alātaśānti Prakaraṇa &middot; अलातशान्तिप्रकरणम्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">स्वभावेनामृतो यस्य धर्मो गच्छति मर्त्यताम् ।<br>कृतकेनामृतस्तस्य कथं स्थास्यत्यविक्रियः॥८॥</div>
+  <div class="verse-iast">svabhāvenāmṛto yasya dharmo gacchati martyatām .<br>kṛtakenāmṛtas tasya kathaṃ sthāsyaty avikriyaḥ..8..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">स्वभावेन अमृतः यस्य धर्मः गच्छति मर्त्यताम् कृतकेन अमृतः तस्य कथम् स्थास्यति अविक्रियः॥</div><div class="vig-iast">svabhāvena amṛtaḥ yasya dharmaḥ gacchati martyatām kṛtakena amṛtaḥ tasya katham sthāsyati avikriyaḥ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यस्य धर्मः स्वभावेन अमृतः मर्त्यताम् गच्छति । तस्य अमृतः कृतकेन कथम् अविक्रियः स्थास्यति ॥</div><div class="vig-iast">yasya dharmaḥ svabhāvena amṛtaḥ martyatām gacchati | tasya amṛtaḥ kṛtakena katham avikriyaḥ sthāsyati ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>How can one who holds that a dharma immortal by nature becomes mortal maintain that, even after this change, the immortal remains unchanged and unmodified?</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो धर्म स्वभावाने अमृत असूनही मर्त्य होतो असे मानतो, त्याच्या मते कृत्रिमरीत्या अमृत राहिलेला धर्म अविकारी कसा राहील?</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वभावेन</span>
+    <span class="word-iast">svabhāvena</span>
+  </div>
+  <div><span class="word-grammar">noun, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by nature, by its own nature</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वभावाने</p>
+  <div class="word-usage">
+    <div class="deva">स्वभावेन इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">svabhāvena iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;svabhāvena&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;svabhāvena&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतः</span>
+    <span class="word-iast">amṛtaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">immortal</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमृत, मरणरहित</p>
+  <div class="word-usage">
+    <div class="deva">अमृतः इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">amṛtaḥ iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;amṛtaḥ&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;amṛtaḥ&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यस्य</span>
+    <span class="word-iast">yasya</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">whose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचा</p>
+  <div class="word-usage">
+    <div class="deva">यस्य इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">yasya iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;yasya&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;yasya&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धर्मः</span>
+    <span class="word-iast">dharmaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">entity, dharma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धर्म</p>
+  <div class="word-usage">
+    <div class="deva">धर्मः इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">dharmaḥ iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;dharmaḥ&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;dharmaḥ&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छति</span>
+    <span class="word-iast">gacchati</span>
+  </div>
+  <div><span class="word-grammar">verb, present 3rd person singular (√gam)</span></div>
+  
+  <p class="word-meaning lang-en">goes, attains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातो</p>
+  <div class="word-usage">
+    <div class="deva">गच्छति इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">gacchati iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;gacchati&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;gacchati&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मर्त्यताम्</span>
+    <span class="word-iast">martyatām</span>
+  </div>
+  <div><span class="word-grammar">noun, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">mortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मर्त्यता</p>
+  <div class="word-usage">
+    <div class="deva">मर्त्यताम् इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">martyatām iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;martyatām&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;martyatām&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कृतकेन</span>
+    <span class="word-iast">kṛtakena</span>
+  </div>
+  <div><span class="word-grammar">adjective, instrumental singular</span></div>
+  
+  <p class="word-meaning lang-en">by the artificial, by the made</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कृत्रिमरीत्या</p>
+  <div class="word-usage">
+    <div class="deva">कृतकेन इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">kṛtakena iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;kṛtakena&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;kṛtakena&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तस्य</span>
+    <span class="word-iast">tasya</span>
+  </div>
+  <div><span class="word-grammar">pronoun, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of him, of that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचा</p>
+  <div class="word-usage">
+    <div class="deva">तस्य इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">tasya iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;tasya&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;tasya&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कथम्</span>
+    <span class="word-iast">katham</span>
+  </div>
+  <div><span class="word-grammar">indeclinable interrogative</span></div>
+  
+  <p class="word-meaning lang-en">how</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कसे</p>
+  <div class="word-usage">
+    <div class="deva">कथम् इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">katham iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;katham&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;katham&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्थास्यति</span>
+    <span class="word-iast">sthāsyati</span>
+  </div>
+  <div><span class="word-grammar">verb, future 3rd person singular (√sthā)</span></div>
+  
+  <p class="word-meaning lang-en">will remain, will stand</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहील</p>
+  <div class="word-usage">
+    <div class="deva">स्थास्यति इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">sthāsyati iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;sthāsyati&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;sthāsyati&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अविक्रियः</span>
+    <span class="word-iast">avikriyaḥ</span>
+  </div>
+  <div><span class="word-grammar">adjective, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">unchanged, without modification</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अविकारी</p>
+  <div class="word-usage">
+    <div class="deva">अविक्रियः इति शब्दः शास्त्रे प्रसिद्धः</div>
+    <div class="usage-iast">avikriyaḥ iti śabdaḥ śāstre prasiddhaḥ</div>
+    <div class="usage-meaning lang-en">The word &#x27;avikriyaḥ&#x27; is well known in the scriptures in this sense.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>&#x27;avikriyaḥ&#x27; हा शब्द शास्त्रात याच अर्थाने प्रसिद्ध आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The birth-theorist wants both: a real change into mortality and an unchanged immortal nature. He cannot have both; the contradiction undoes his theory.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जन्मवादी दोन्ही हवे असते: मर्त्यतेत खरा बदल आणि तरीही न बदललेली अमृत प्रकृती. दोन्ही एकत्र शक्य नाहीत; हाच विरोध त्याचा सिद्धांत मोडतो.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara defines prakṛti so tightly that birth becomes impossible: what is acquired, inborn, unmade and never abandoned is nature, and mortality fits none of these marks for the immortal Self. Imagined old age and death are a deviation of thought, not of nature.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य प्रकृतीची इतकी घट्ट व्याख्या करतात की जन्म अशक्य होतो: जे प्राप्त, सहज, अकृत आणि कधीही न सोडले जाणारे ते प्रकृती; आणि अमृत आत्म्यासाठी मर्त्यता या लक्षणांपैकी कोणालाही बसत नाही. कल्पिलेली जरा-मृत्यू ही विचाराचा विपर्यास आहे, प्रकृतीचा नाही.</p></div></div><div class="commentary"><div class="src">Anandagiri <span class="meta">(Advaita · tika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Anandagiri glosses &#x27;never gives up itself&#x27;: a nature that could be lost would be an adventitious quality, not nature. Hence the thought &#x27;I age, I die&#x27; cannot touch the nature of the dharmas.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी &#x27;स्वतःला कधीही सोडत नाही&#x27; याचे स्पष्टीकरण करतात: गमावता येणारी प्रकृती ही आगंतुक गुण असेल, प्रकृती नाही. म्हणून &#x27;मी जीर्ण होतो, मी मरतो&#x27; हा विचार धर्मांच्या प्रकृतीला स्पर्श करू शकत नाही.</p></div></div><div class="commentary"><div class="src">Swami Gambhirananda <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gambhirananda&#x27;s translation of the prakṛti verse lists its marks — acquired wholly, intrinsic, inborn, non-produced, immutable — as the test by which every birth-theory is to be judged and found wanting.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गंभीरनंदांचा प्रकृतीश्लोकाचा अनुवाद तिची लक्षणे — पूर्णपणे प्राप्त, आंतरिक, जन्मजात, अनुत्पन्न, अविकारी — हीच कसोटी म्हणून देतो, जिच्यावर प्रत्येक जन्मसिद्धांत तपासला जातो आणि उणा पडतो.</p></div></div>
+
+<div class="pagenav"><a href="karika-7.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Karika 4.7</div></a><a class="next" href="karika-9.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Karika 4.9</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

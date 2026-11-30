@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agama Prakarana — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Mandukya</span><span class="bl-mr lang-mr">माण्डूक्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Āgama Prakaraṇa</span><span class="bl-mr lang-mr">आगम प्रकरण</span></span>
+</div>
+<h1><span class="bl-en lang-en">Āgama Prakaraṇa</span><span class="bl-mr lang-mr">आगम प्रकरण</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">आगमप्रकरणम्</div>
+<p class="meta">The Chapter on Scriptural Testimony — Gaudapada&#x27;s exposition of the Mandukya Upanishad &middot; 29 units</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Agama Prakarana — &#x27;the chapter based on scriptural testimony&#x27; — is Gaudapada&#x27;s verse exposition of the Mandukya Upanishad itself. In 29 karikas it does three things: first (1-9) it consolidates the three quarters of the Self — Vishva, Taijasa and Prajna — and surveys the rival theories of creation; then (10-18) it distinguishes Prajna from Turiya, the Fourth; then (19-23) it matches the three quarters to the three letters of Om, a, u and m; and finally (24-29) it turns Om itself into a meditation leading to the partless Fourth. A note on counting, stated plainly: the invocatory mangala verse beginning prajnanam svapradhanaih is prefatory. It is already covered in the stotra library (mandukya-karika-mangala-shloka) and is NOT counted in the Agama 29. This file covers karikas 1-29 only, beginning bahish-prajno vibhur vishvo.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आगम प्रकरण — &#x27;श्रुतीच्या प्रमाणावर आधारलेला अध्याय&#x27; — म्हणजे गौडपादांनी स्वतः माण्डूक्य उपनिषदावर केलेले पद्यमय विवरण. 29 कारिकांमध्ये ते तीन गोष्टी करते: प्रथम (1-9) आत्म्याचे तीन पाद — विश्व, तैजस आणि प्राज्ञ — एकत्र आणून सृष्टिविषयक प्रतिस्पर्धी सिद्धान्तांचा आढावा घेते; नंतर (10-18) प्राज्ञाला तुरीय, चतुर्थ, यापासून वेगळे करते; नंतर (19-23) त्या तीन पादांचा ॐकाराच्या अ, उ आणि म या तीन अक्षरांशी मेळ घालते; आणि शेवटी (24-29) ॐकारालाच निरवयव चतुर्थाकडे नेणारे ध्यान बनवते. मोजणीबाबत एक टीप, स्पष्टपणे सांगितलेली: &#x27;प्रज्ञानं स्वप्रधानैः&#x27; अशी सुरुवात असलेला आवाहनात्मक मंगलश्लोक प्रस्तावनात्मक आहे. तो स्तोत्र-ग्रंथालयात (mandukya-karika-mangala-shloka) आधीच समाविष्ट आहे आणि आगमच्या 29 मध्ये मोजला जात नाही. या संचात फक्त कारिका 1-29 आहेत, &#x27;बहिष्प्रज्ञो विभुर्विश्वो&#x27; पासून सुरू होणाऱ्या.</p></div>
+<div class="recnote lang-en"><b>About this Upaniṣad.</b> Māṇḍūkya is the shortest principal Upaniṣad (12 mantras, Atharvaveda, no. 6 in the Muktikā canon), with no teacher–student dialogue inside the text itself — it speaks directly about Om and the four quarters of the Self. Read the full high-level overview, including its place in the Veda, its commentaries, and its philosophy, on the <a href="../overview.html">Overview page</a>.</div><div class="recnote lang-mr"><b>या उपनिषदाबद्दल.</b> माण्डूक्य हे सर्वांत छोटे मुख्य उपनिषद आहे (12 मंत्र, अथर्ववेद, मुक्तिका यादीत 6 वे), ग्रंथात गुरू–शिष्य संवाद नाही — ते थेट ॐ आणि आत्म्याच्या चार पादांबद्दल बोलते. वेदातील त्याचे स्थान, त्याची भाष्यपरंपरा आणि त्याचे तत्त्वज्ञान यांसह संपूर्ण उच्च-स्तरीय विहंगावलोकन <a href="../overview.html">विहंगावलोकन पानावर</a> वाचा.</div>
+
+<ul class="themes lang-en"><li>The one Self known threefold: Vishva (waking), Taijasa (dream), Prajna (deep sleep)</li><li>Turiya distinguished from Prajna: no seed-sleep in the Fourth</li><li>Rival theories of creation surveyed and set aside (1.6-1.9)</li><li>Om quarter by quarter: a = Vishva, u = Taijasa, m = Prajna, the partless = Turiya</li><li>Meditation on Om as the fearless Brahman (1.24-1.29)</li></ul><ul class="themes lang-mr"><li>तीन प्रकारे ज्ञात असलेला एकच आत्मा: विश्व (जागरण), तैजस (स्वप्न), प्राज्ञ (सुषुप्ती)</li><li>प्राज्ञापासून वेगळे केलेले तुरीय: चतुर्थात बीजनिद्रा नाही</li><li>सृष्टिविषयक प्रतिस्पर्धी सिद्धान्तांचा आढावा घेऊन ते बाजूला ठेवले (1.6-1.9)</li><li>ॐकार पादशः: अ = विश्व, उ = तैजस, म = प्राज्ञ, निरवयव = तुरीय</li><li>निर्भय ब्रह्म म्हणून ॐकाराचे ध्यान (1.24-1.29)</li></ul>
+<form class="goto" data-pat="karika-{k}.html" data-max="29"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">kārikā</span><span class="bl-mr lang-mr">कारिका</span> <input name="k" type="number" min="1" max="29" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="karika-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.1</span><span class="bl-mr lang-mr">कारिका 1.1</span></span>
+  <span><span class="deva verse-first">बहिष्प्रज्ञो विभुर्विश्वो ह्यन्तःप्रज्ञस्तु तैजसः।</span></span>
+</a>
+<a class="verse-link" href="karika-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.2</span><span class="bl-mr lang-mr">कारिका 1.2</span></span>
+  <span><span class="deva verse-first">दक्षिणाक्षिमुखे विश्वो मनस्यन्तस्तु तैजसः।</span></span>
+</a>
+<a class="verse-link" href="karika-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.3</span><span class="bl-mr lang-mr">कारिका 1.3</span></span>
+  <span><span class="deva verse-first">विश्वो हि स्थूलभुङ्नित्यं तैजसः प्रविविक्तभुक्।</span></span>
+</a>
+<a class="verse-link" href="karika-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.4</span><span class="bl-mr lang-mr">कारिका 1.4</span></span>
+  <span><span class="deva verse-first">स्थूलं तर्पयते विश्वं प्रविविक्तं तु तैजसम्।</span></span>
+</a>
+<a class="verse-link" href="karika-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.5</span><span class="bl-mr lang-mr">कारिका 1.5</span></span>
+  <span><span class="deva verse-first">त्रिषु धामसु यद्भोज्यं भोक्ता यश्च प्रकीर्तितः।</span></span>
+</a>
+<a class="verse-link" href="karika-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.6</span><span class="bl-mr lang-mr">कारिका 1.6</span></span>
+  <span><span class="deva verse-first">प्रभवः सर्वभावानां सतामिति विनिश्चयः।</span></span>
+</a>
+<a class="verse-link" href="karika-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.7</span><span class="bl-mr lang-mr">कारिका 1.7</span></span>
+  <span><span class="deva verse-first">विभूतिं प्रसवं त्वन्ये मन्यन्ते सृष्टिचिन्तकाः।</span></span>
+</a>
+<a class="verse-link" href="karika-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.8</span><span class="bl-mr lang-mr">कारिका 1.8</span></span>
+  <span><span class="deva verse-first">इच्छामात्रं प्रभोः सृष्टिरिति सृष्टौ विनिश्चिताः।</span></span>
+</a>
+<a class="verse-link" href="karika-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.9</span><span class="bl-mr lang-mr">कारिका 1.9</span></span>
+  <span><span class="deva verse-first">भोगार्थं सृष्टिरित्यन्ये क्रीडार्थमिति चापरे।</span></span>
+</a>
+<a class="verse-link" href="karika-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.10</span><span class="bl-mr lang-mr">कारिका 1.10</span></span>
+  <span><span class="deva verse-first">निवृत्तेः सर्वदुःखानामीशानः प्रभुरव्ययः।</span></span>
+</a>
+<a class="verse-link" href="karika-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.11</span><span class="bl-mr lang-mr">कारिका 1.11</span></span>
+  <span><span class="deva verse-first">कार्यकारणबद्धौ ताविष्येते विश्वतैजसौ।</span></span>
+</a>
+<a class="verse-link" href="karika-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.12</span><span class="bl-mr lang-mr">कारिका 1.12</span></span>
+  <span><span class="deva verse-first">नात्मानं न परांश्चैव न सत्यं नापि चानृतम्।</span></span>
+</a>
+<a class="verse-link" href="karika-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.13</span><span class="bl-mr lang-mr">कारिका 1.13</span></span>
+  <span><span class="deva verse-first">द्वैतस्याग्रहणं तुल्यमुभयोः प्राज्ञतुर्ययोः।</span></span>
+</a>
+<a class="verse-link" href="karika-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.14</span><span class="bl-mr lang-mr">कारिका 1.14</span></span>
+  <span><span class="deva verse-first">स्वप्ननिद्रायुतावाद्यौ प्राज्ञस्त्वस्वप्ननिद्रया।</span></span>
+</a>
+<a class="verse-link" href="karika-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.15</span><span class="bl-mr lang-mr">कारिका 1.15</span></span>
+  <span><span class="deva verse-first">अन्यथा गृह्णतः स्वप्नो निद्रा तत्त्वमजानतः।</span></span>
+</a>
+<a class="verse-link" href="karika-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.16</span><span class="bl-mr lang-mr">कारिका 1.16</span></span>
+  <span><span class="deva verse-first">अनादिमायया सुप्तो यदा जीवः प्रबुध्यते।</span></span>
+</a>
+<a class="verse-link" href="karika-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.17</span><span class="bl-mr lang-mr">कारिका 1.17</span></span>
+  <span><span class="deva verse-first">प्रपञ्चो यदि विद्येत निवर्तेत न संशयः।</span></span>
+</a>
+<a class="verse-link" href="karika-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.18</span><span class="bl-mr lang-mr">कारिका 1.18</span></span>
+  <span><span class="deva verse-first">विकल्पो विनिवर्तेत कल्पितो यदि केनचित्।</span></span>
+</a>
+<a class="verse-link" href="karika-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.19</span><span class="bl-mr lang-mr">कारिका 1.19</span></span>
+  <span><span class="deva verse-first">विश्वस्यात्वविवक्षायामादिसामान्यमुत्कटम्।</span></span>
+</a>
+<a class="verse-link" href="karika-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.20</span><span class="bl-mr lang-mr">कारिका 1.20</span></span>
+  <span><span class="deva verse-first">तैजसस्योत्वविज्ञान उत्कर्षो दृश्यते स्फुटम्।</span></span>
+</a>
+<a class="verse-link" href="karika-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.21</span><span class="bl-mr lang-mr">कारिका 1.21</span></span>
+  <span><span class="deva verse-first">मकारभावे प्राज्ञस्य मानसामान्यमुत्कटम्।</span></span>
+</a>
+<a class="verse-link" href="karika-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.22</span><span class="bl-mr lang-mr">कारिका 1.22</span></span>
+  <span><span class="deva verse-first">त्रिषु धामसु यत्तुल्यं सामान्यं वेत्ति निश्चितः।</span></span>
+</a>
+<a class="verse-link" href="karika-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.23</span><span class="bl-mr lang-mr">कारिका 1.23</span></span>
+  <span><span class="deva verse-first">अकारो नयते विश्वमुकारश्चापि तैजसम्।</span></span>
+</a>
+<a class="verse-link" href="karika-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.24</span><span class="bl-mr lang-mr">कारिका 1.24</span></span>
+  <span><span class="deva verse-first">ओंकारं पादशो विद्यात्पादा मात्रा न संशयः।</span></span>
+</a>
+<a class="verse-link" href="karika-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.25</span><span class="bl-mr lang-mr">कारिका 1.25</span></span>
+  <span><span class="deva verse-first">युञ्जीत प्रणवे चेतः प्रणवो ब्रह्म निर्भयम्।</span></span>
+</a>
+<a class="verse-link" href="karika-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.26</span><span class="bl-mr lang-mr">कारिका 1.26</span></span>
+  <span><span class="deva verse-first">प्रणवो ह्यपरं ब्रह्म प्रणवश्च परः स्मृतः।</span></span>
+</a>
+<a class="verse-link" href="karika-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.27</span><span class="bl-mr lang-mr">कारिका 1.27</span></span>
+  <span><span class="deva verse-first">सर्वस्य प्रणवो ह्यादिर्मध्यमन्तस्तथैव च।</span></span>
+</a>
+<a class="verse-link" href="karika-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.28</span><span class="bl-mr lang-mr">कारिका 1.28</span></span>
+  <span><span class="deva verse-first">प्रणवं हीश्वरं विद्यात्सर्वस्य हृदि संस्थितम्।</span></span>
+</a>
+<a class="verse-link" href="karika-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 1.29</span><span class="bl-mr lang-mr">कारिका 1.29</span></span>
+  <span><span class="deva verse-first">अमात्रोऽनन्तमात्रश्च द्वैतस्योपशमः शिवः।</span></span>
+</a>
+<div class="pagenav"><a href="../upanishad/index.html"><div class="lbl">&larr; Previous section</div><div>Māṇḍūkya Upaniṣad</div></a><a class="next" href="../vaitathya-prakarana/index.html"><div class="lbl">Next section &rarr;</div><div>Vaitathya Prakarana</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

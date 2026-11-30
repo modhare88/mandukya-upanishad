@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karika 2.18 — Vaitathya Prakarana: “निश्चितायां यथा रज्ज्वां विकल्पो विनिवर्तते । रज्जुरेवेति चाद्वैतं तद्वदात्मविनिश्चयः ॥१८॥” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Karika 2.18 — Vaitathya Prakarana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vaitathya Prakarana</a><span>&rsaquo;</span>
+  <span class="here">Karika 2.18</span>
+</div>
+<h1>Karika 2.18</h1>
+
+<p class="meta">Vaitathya Prakarana &middot; वैतथ्यप्रकरणम्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">निश्चितायां यथा रज्ज्वां विकल्पो विनिवर्तते । रज्जुरेवेति चाद्वैतं तद्वदात्मविनिश्चयः ॥१८॥</div>
+  <div class="verse-iast">niścitāyāṃ yathā rajjvāṃ vikalpo vinivartate | rajjureveti cādvaitaṃ tadvadātmaviniścayaḥ || 2-18 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">निश्चितायाम् यथा रज्ज्वाम् विकल्पः विनिवर्तते रज्जुः एव इति च अद्वैतम् तद्वत् आत्मविनिश्चयः</div><div class="vig-iast">niścitāyām yathā rajvām vikalpaḥ vinivartate rajjuḥ eva iti ca advaitam tadvat ātmaviniścayaḥ</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यथा निश्चितायाम् रज्ज्वाम् विकल्पः विनिवर्तते । रज्जुः एव इति च अद्वैतम् । तद्वत् आत्मविनिश्चयः (भवति) ॥</div><div class="vig-iast">yathā niścitāyām rajvām vikalpaḥ vinivartate | rajjuḥ eva iti ca advaitam | tadvat ātmaviniścayaḥ (bhavati) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As, when the rope is ascertained, imagination ceases and the rope alone remains, non-dual, so too is the ascertainment of the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जशी दोरी निश्चित झाल्यावर कल्पना निवृत्त होते आणि दोरीच एकटी, अद्वैत राहते, तसाच आत्म्याचा निश्चय होतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निश्चितायाम्</span>
+    <span class="word-iast">niścitāyām</span>
+  </div>
+  <div><span class="word-grammar">past participle, locative singular feminine (नि-√चि)</span></div>
+  
+  <p class="word-meaning lang-en">when ascertained, when known</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निश्चित झाल्यावर</p>
+  <div class="word-usage">
+    <div class="deva">निश्चितायां रज्ज्वां विकल्पः निवर्तते।</div>
+    <div class="usage-iast">niścitāyāṃ rajvāṃ vikalpaḥ nivartate.</div>
+    <div class="usage-meaning lang-en">When the rope is ascertained, imagination ceases.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरी निश्चित झाल्यावर कल्पना निवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable, correlative</span></div>
+  
+  <p class="word-meaning lang-en">just as, as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे</p>
+  <div class="word-usage">
+    <div class="deva">यथा रज्जुः तथा आत्मा।</div>
+    <div class="usage-iast">yathā rajjuḥ tathā ātmā.</div>
+    <div class="usage-meaning lang-en">As the rope, so the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जशी दोरी, तसा आत्मा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रज्ज्वाम्</span>
+    <span class="word-iast">rajjvām</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, locative singular</span></div>
+  
+  <p class="word-meaning lang-en">in/on the rope</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरीवर</p>
+  <div class="word-usage">
+    <div class="deva">रज्ज्वां विकल्पः निवर्तते।</div>
+    <div class="usage-iast">rajvāṃ vikalpaḥ nivartate.</div>
+    <div class="usage-meaning lang-en">On the rope, imagination ceases.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरीवर कल्पना निवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विकल्पः</span>
+    <span class="word-iast">vikalpaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">imagination, fancy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पना, विकल्प</p>
+  <div class="word-usage">
+    <div class="deva">विकल्पः ज्ञानेन निवर्तते।</div>
+    <div class="usage-iast">vikalpaḥ jñānena nivartate.</div>
+    <div class="usage-meaning lang-en">Imagination ceases by knowledge.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानाने कल्पना निवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विनिवर्तते</span>
+    <span class="word-iast">vinivartate</span>
+  </div>
+  <div><span class="word-grammar">verb, root √वृत् with वि-नि, present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">ceases, turns back</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>निवृत्त होते</p>
+  <div class="word-usage">
+    <div class="deva">विकल्पः विनिवर्तते।</div>
+    <div class="usage-iast">vikalpaḥ vinivartate.</div>
+    <div class="usage-meaning lang-en">Imagination ceases.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्पना निवृत्त होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रज्जुः</span>
+    <span class="word-iast">rajjuḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">a rope</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दोरी</p>
+  <div class="word-usage">
+    <div class="deva">रज्जुः अन्धकारे न ज्ञायते।</div>
+    <div class="usage-iast">rajjuḥ andhakāre na jñāyate.</div>
+    <div class="usage-meaning lang-en">The rope is not known in darkness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंधारात दोरी ओळखली जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">only, indeed, just</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ, च</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा एव सत्यम्।</div>
+    <div class="usage-iast">ātmā eva satyam.</div>
+    <div class="usage-meaning lang-en">The Self alone is real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्माच सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">thus, so (marks quotation)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, म्हणून</p>
+  <div class="word-usage">
+    <div class="deva">इति उक्तं शास्त्रे।</div>
+    <div class="usage-iast">iti uktaṃ śāstre.</div>
+    <div class="usage-meaning lang-en">Thus it is said in scripture.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे शास्त्रात सांगितले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि, तसेच</p>
+  <div class="word-usage">
+    <div class="deva">रामः च कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ ca kṛṣṇaḥ ca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्वैतम्</span>
+    <span class="word-iast">advaitam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">non-duality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैताला</p>
+  <div class="word-usage">
+    <div class="deva">अद्वैतं समनुप्राप्य।</div>
+    <div class="usage-iast">advaitaṃ samanuprāpya.</div>
+    <div class="usage-meaning lang-en">Having attained non-duality.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैत प्राप्त करून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्वत्</span>
+    <span class="word-iast">tadvat</span>
+  </div>
+  <div><span class="word-grammar">indeclinable (तद्-वत्)</span></div>
+  
+  <p class="word-meaning lang-en">likewise, in the same way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचप्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">तद्वत् आत्मा विकल्पितः।</div>
+    <div class="usage-iast">tadvat ātmā vikalpitaḥ.</div>
+    <div class="usage-meaning lang-en">Likewise the Self is imagined.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचप्रमाणे आत्मा कल्पिला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मविनिश्चयः</span>
+    <span class="word-iast">ātmaviniścayaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">ascertainment of the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याचा निश्चय</p>
+  <div class="word-usage">
+    <div class="deva">तद्वत् आत्मविनिश्चयः।</div>
+    <div class="usage-iast">tadvat ātmaviniścayaḥ.</div>
+    <div class="usage-meaning lang-en">Likewise is the ascertainment of the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचप्रमाणे आत्म्याचा निश्चय होतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Liberation is not the destruction of the world but the cessation of mis-taking. The rope does not change when the snake vanishes; the seer changes. Knowledge does not create the Self — it removes the superimposition that hid it, leaving what was always there, alone.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मुक्ती म्हणजे जगाचा नाश नाही तर चुकीने घेण्याची निवृत्ती आहे. साप नाहीसा झाल्यावर दोरी बदलत नाही; पाहणारा बदलतो. ज्ञान आत्म्याची निर्मिती करत नाही — ते त्याला झाकणारा अध्यारोप काढते, आणि जे नेहमी होते तेच एकटे उरते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara completes the illustration: niścaya ends vikalpa without producing anything new; &#x27;the rope alone&#x27; is advaita itself, and so is ātmaviniścaya.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य दृष्टान्त पूर्ण करतात: निश्चय काहीही नवे निर्माण न करता विकल्प संपवतो; &#x27;दोरीच&#x27; हेच अद्वैत आहे, आणि आत्मविनिश्चयही तसाच आहे.</p></div></div><div class="commentary"><div class="src">Ānandagiri <span class="meta">(Advaita · tika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri stresses eva: the rope alone — exclusion, not addition, is the content of realisation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी &#x27;एव&#x27; वर भर देतात: दोरीच — वगळणे, भर घालणे नव्हे, हेच साक्षात्काराचे आशय आहे.</p></div></div><div class="commentary"><div class="src">Swami Nikhilananda <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilananda renders the verse as the rope known, illusion ceasing, the rope alone remaining in non-duality — so with the Self.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद या श्लोकाचा अनुवाद असा करतात की दोरी ज्ञात झाल्यावर भ्रम थांबतो, दोरीच अद्वैत रूपात उरते — आत्म्याबाबतही तसेच.</p></div></div>
+
+<div class="pagenav"><a href="karika-17.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Karika 2.17</div></a><a class="next" href="karika-19.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Karika 2.19</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

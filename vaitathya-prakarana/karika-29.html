@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karika 2.29 — Vaitathya Prakarana: “यं भावं दर्शयेद्यस्य तं भावं स तु पश्यति । तं चावति स भूत्वाऽसौ तद्ग्रहः समुपैति तम् ॥२९॥” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Karika 2.29 — Vaitathya Prakarana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Vaitathya Prakarana</a><span>&rsaquo;</span>
+  <span class="here">Karika 2.29</span>
+</div>
+<h1>Karika 2.29</h1>
+
+<p class="meta">Vaitathya Prakarana &middot; वैतथ्यप्रकरणम्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यं भावं दर्शयेद्यस्य तं भावं स तु पश्यति । तं चावति स भूत्वाऽसौ तद्ग्रहः समुपैति तम् ॥२९॥</div>
+  <div class="verse-iast">yaṃ bhāvaṃ darśayedyasya taṃ bhāvaṃ sa tu paśyati | taṃ cāvati sa bhūtvā&#x27;sau tadgrahaḥ samupaiti tam || 2-29 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यम् भावम् दर्शयेत् यस्य तम् भावम् सः तु पश्यति तम् च अवति सः भूत्वा असौ तद्ग्रहः समुपैति तम्</div><div class="vig-iast">yam bhāvam darśayet yasya tam bhāvam saḥ tu paśyati tam ca avati saḥ bhūtvā asau tadgrahaḥ samupaiti tam</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यम् भावम् यस्य दर्शयेत् तम् भावम् सः तु पश्यति । सः भूत्वा तम् च अवति । असौ तद्ग्रहः तम् समुपैति ॥</div><div class="vig-iast">yam bhāvam yasya darśayet tam bhāvam saḥ tu paśyati | saḥ bhūtvā tam ca avati | asau tadgrahaḥ tam samupaiti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Whatever idea a teacher shows to a disciple, that idea alone he sees; and becoming one with it, it protects him. Absorption in that idea culminates in him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गुरु शिष्याला जो भाव दाखवतील, तोच भाव तो पाहतो; आणि त्याच्याशी एक होऊन तो भाव त्याचे रक्षण करतो. त्या भावातील तल्लीनता त्याच्यात परिपूर्ण होते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यम्</span>
+    <span class="word-iast">yam</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, accusative singular masculine</span></div>
+  
+  <p class="word-meaning lang-en">whom, which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याला</p>
+  <div class="word-usage">
+    <div class="deva">यं पश्यति तं जानाति।</div>
+    <div class="usage-iast">yaṃ paśyati taṃ jānāti.</div>
+    <div class="usage-meaning lang-en">Whom he sees, him he knows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याला पाहतो त्याला जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावम्</span>
+    <span class="word-iast">bhāvam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">an entity, a thing, an idea</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पदार्थाला, भावाला</p>
+  <div class="word-usage">
+    <div class="deva">भावं दर्शयेत् गुरुः।</div>
+    <div class="usage-iast">bhāvaṃ darśayet guruḥ.</div>
+    <div class="usage-meaning lang-en">The teacher shows an entity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु पदार्थ दाखवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दर्शयेत्</span>
+    <span class="word-iast">darśayet</span>
+  </div>
+  <div><span class="word-grammar">verb, root √दृश् causative optative 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">he might show</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो दाखवील</p>
+  <div class="word-usage">
+    <div class="deva">गुरुः भावं दर्शयेत्।</div>
+    <div class="usage-iast">guruḥ bhāvaṃ darśayet.</div>
+    <div class="usage-meaning lang-en">The teacher might show an entity.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु पदार्थ दाखवतील.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यस्य</span>
+    <span class="word-iast">yasya</span>
+  </div>
+  <div><span class="word-grammar">relative pronoun, genitive singular</span></div>
+  
+  <p class="word-meaning lang-en">of whom, whose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याचे</p>
+  <div class="word-usage">
+    <div class="deva">यस्य ज्ञानं सः मुक्तः।</div>
+    <div class="usage-iast">yasya jñānaṃ saḥ muktaḥ.</div>
+    <div class="usage-meaning lang-en">Whose knowledge is, he is free.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याला ज्ञान आहे तो मुक्त आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तम्</span>
+    <span class="word-iast">tam</span>
+  </div>
+  <div><span class="word-grammar">pronoun, accusative singular masculine</span></div>
+  
+  <p class="word-meaning lang-en">him, that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तं पश्यति।</div>
+    <div class="usage-iast">taṃ paśyati.</div>
+    <div class="usage-meaning lang-en">He sees him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो त्याला पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar">pronoun, nominative singular masculine (तद्)</span></div>
+  
+  <p class="word-meaning lang-en">he, that one</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">सः पश्यति।</div>
+    <div class="usage-iast">saḥ paśyati.</div>
+    <div class="usage-meaning lang-en">He sees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तु</span>
+    <span class="word-iast">tu</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">but, indeed, however (emphatic)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण, तर, खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">सः तु न गच्छति।</div>
+    <div class="usage-iast">saḥ tu na gacchati.</div>
+    <div class="usage-meaning lang-en">But he does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पण तो जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्यति</span>
+    <span class="word-iast">paśyati</span>
+  </div>
+  <div><span class="word-grammar">verb, root √दृश् (to see), present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">he sees</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो पाहतो</p>
+  <div class="word-usage">
+    <div class="deva">सः रथं पश्यति।</div>
+    <div class="usage-iast">saḥ rathaṃ paśyati.</div>
+    <div class="usage-meaning lang-en">He sees a chariot.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो रथ पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि, तसेच</p>
+  <div class="word-usage">
+    <div class="deva">रामः च कृष्णः च गच्छतः।</div>
+    <div class="usage-iast">rāmaḥ ca kṛṣṇaḥ ca gacchataḥ.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण जातात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अवति</span>
+    <span class="word-iast">avati</span>
+  </div>
+  <div><span class="word-grammar">verb, root √अव् (to protect), present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">he protects, it protects</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो रक्षण करतो</p>
+  <div class="word-usage">
+    <div class="deva">भावः शिष्यं अवति।</div>
+    <div class="usage-iast">bhāvaḥ śiṣyaṃ avati.</div>
+    <div class="usage-meaning lang-en">The idea protects the disciple.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भाव शिष्याचे रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत्वा</span>
+    <span class="word-iast">bhūtvā</span>
+  </div>
+  <div><span class="word-grammar">gerund (root √भू)</span></div>
+  
+  <p class="word-meaning lang-en">having become</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>होऊन</p>
+  <div class="word-usage">
+    <div class="deva">भूत्वा सः अवति।</div>
+    <div class="usage-iast">bhūtvā saḥ avati.</div>
+    <div class="usage-meaning lang-en">Having become one, he protects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एक होऊन तो रक्षण करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असौ</span>
+    <span class="word-iast">asau</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, nominative singular masculine</span></div>
+  
+  <p class="word-meaning lang-en">that one (remote)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो (दूरचा)</p>
+  <div class="word-usage">
+    <div class="deva">असौ गच्छति।</div>
+    <div class="usage-iast">asau gacchati.</div>
+    <div class="usage-meaning lang-en">That one goes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तद्ग्रहः</span>
+    <span class="word-iast">tadgrahaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular (तद्-ग्रह)</span></div>
+  
+  <p class="word-meaning lang-en">absorption in that, grasping of that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यात तल्लीनता, त्याचा ग्रह</p>
+  <div class="word-usage">
+    <div class="deva">तद्ग्रहः तं समुपैति।</div>
+    <div class="usage-iast">tadgrahaḥ taṃ samupaiti.</div>
+    <div class="usage-meaning lang-en">Absorption in that reaches him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यातील तल्लीनता त्याच्यापर्यंत पोहोचते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समुपैति</span>
+    <span class="word-iast">samupaiti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √इ with सम्-उप, present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">it reaches, attains, culminates</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पोहोचते</p>
+  <div class="word-usage">
+    <div class="deva">तद्ग्रहः तं समुपैति।</div>
+    <div class="usage-iast">tadgrahaḥ taṃ samupaiti.</div>
+    <div class="usage-meaning lang-en">That absorption reaches him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती तल्लीनता त्याला प्राप्त होते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>A sobering psychology of teaching: the disciple sees what the teacher shows, becomes what he contemplates, and is &#x27;protected&#x27; — confirmed — by it. This explains why every school is self-confirming, and why a teacher&#x27;s responsibility is immense: he must show what liberates, not merely what fascinates.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शिकवणीचे गांभीर्याने घ्यावे असे मानसशास्त्र: शिष्य गुरु जे दाखवतात तेच पाहतो, ज्याचे चिंतन करतो तेच होतो, आणि त्याकडून &#x27;रक्षित&#x27; — पुष्ट — होतो. हेच स्पष्ट करते की प्रत्येक पंथ स्वतःची पुष्टी का करतो, आणि गुरुची जबाबदारी का प्रचंड आहे: त्याने जे मोहित करते ते नव्हे, तर जे मुक्त करते ते दाखवावे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Ādi Śaṅkarācārya <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains the mechanism of fixation: the taught bhāva becomes the disciple&#x27;s sole vision, then his identity, then his protection — a closed loop of vikalpa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य स्थिरतेची यंत्रणा स्पष्ट करतात: शिकवलेला भाव शिष्याची एकमेव दृष्टी बनतो, मग त्याची ओळख, मग त्याचे रक्षण — विकल्पाचे बंद वर्तुळ.</p></div></div><div class="commentary"><div class="src">Ānandagiri <span class="meta">(Advaita · tika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri glosses tadgrahaḥ: absorption (graha) in the taught idea is what makes it seem self-evident, and therefore hard to question.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी &#x27;तद्ग्रहः&#x27; स्पष्ट करतात: शिकवलेल्या कल्पनेतील तल्लीनता (ग्रह) तिला स्वयंप्रकाश वाटायला लावते, आणि म्हणून ती प्रश्नांकित करणे कठीण होते.</p></div></div><div class="commentary"><div class="src">Swami Nikhilananda <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilananda renders the verse as the disciple seeing only what the teacher shows, becoming one with it, protected by it, absorption culminating in him.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद या श्लोकाचा अनुवाद असा करतात की शिष्य गुरु जे दाखवतात तेच पाहतो, त्याच्याशी एक होतो, त्याकडून रक्षित होतो, तल्लीनता त्याच्यात परिपूर्ण होते.</p></div></div>
+
+<div class="pagenav"><a href="karika-28.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Karika 2.28</div></a><a class="next" href="karika-30.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Karika 2.30</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

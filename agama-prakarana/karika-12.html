@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Karika 1.12 — Agama Prakarana: “नात्मानं न परांश्चैव न सत्यं नापि चानृतम्।” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Karika 1.12 — Agama Prakarana</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Agama Prakarana</a><span>&rsaquo;</span>
+  <span class="here">Karika 1.12</span>
+</div>
+<h1>Karika 1.12</h1>
+<div class="recnote"><b>Related.</b> <a href="../upanishad/mantra-7.html">Mantra 7</a></div>
+<p class="meta">Agama Prakarana &middot; आगमप्रकरणम्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">नात्मानं न परांश्चैव न सत्यं नापि चानृतम्।<br>प्राज्ञः किञ्चन संवेत्ति तुर्यं तत्सर्वदृक्सदा॥१२॥</div>
+  <div class="verse-iast">nātmānaṃ na parāṃścaiva na satyaṃ nāpi cānṛtam.<br>prājñaḥ kiñcana saṃvetti turyaṃ tatsarvadṛksadā..12..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न आत्मानम् न परान् च एव न सत्यम् न अपि च अनृतम्।<br>प्राज्ञः किञ्चन संवेत्ति तुर्यम् तत् सर्वदृक् सदा॥</div><div class="vig-iast">na ātmānam na parān ca eva na satyam na api ca anṛtam.<br>prājñaḥ kiñcana saṃvetti turyam tat sarvadṛk sadā..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">प्राज्ञः न आत्मानम् न परान् च एव न सत्यम् न अपि च अनृतम् किञ्चन संवेत्ति। तत् तुर्यम् सदा सर्वदृक् (अस्ति)॥</div><div class="vig-iast">prājñaḥ na ātmānam na parān ca eva na satyam na api ca anṛtam kiñcana saṃvetti | tat turyam sadā sarvadṛk (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Prajna knows nothing at all — neither himself nor others, neither truth nor untruth. But that Turiya is ever the all-seer.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्राज्ञ काहीही संवेत्ति नाही — न आत्मानं, न परांना, न सत्यं, न अनृतं. पण ते तुर्यं सदा सर्वदृक् आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle (negation)</span></div>
+  <div class="word-form">In this verse: ना-</div>
+  <p class="word-meaning lang-en">not, no, neither</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही; न</p>
+  <div class="word-usage">
+    <div class="deva">न गच्छति।</div>
+    <div class="usage-iast">na gacchati.</div>
+    <div class="usage-meaning lang-en">He does not go.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मानम्</span>
+    <span class="word-iast">ātmānam</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, accusative singular</span></div>
+  <div class="word-form">In this verse: आत्मानं</div>
+  <p class="word-meaning lang-en">the self, oneself</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला; स्वतःला</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं जानाति।</div>
+    <div class="usage-iast">ātmānaṃ jānāti.</div>
+    <div class="usage-meaning lang-en">He knows the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्म्याला जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">परान्</span>
+    <span class="word-iast">parān</span>
+  </div>
+  <div><span class="word-grammar">pronoun/adjective, masculine, accusative plural</span></div>
+  <div class="word-form">In this verse: परांश्-</div>
+  <p class="word-meaning lang-en">others, other people</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>परांना; इतरांना</p>
+  <div class="word-usage">
+    <div class="deva">परान् पश्यति।</div>
+    <div class="usage-iast">parān paśyati.</div>
+    <div class="usage-meaning lang-en">He sees others.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो इतरांना पाहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: चैव</div>
+  <p class="word-meaning lang-en">and, also</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि; च</p>
+  <div class="word-usage">
+    <div class="deva">रामश्च कृष्णश्च।</div>
+    <div class="usage-iast">rāmaś ca kṛṣṇaś ca.</div>
+    <div class="usage-meaning lang-en">Rama and Krishna.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम आणि कृष्ण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एव</span>
+    <span class="word-iast">eva</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">indeed, just, only</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>च; एव</p>
+  <div class="word-usage">
+    <div class="deva">आत्मैव सत्यम्।</div>
+    <div class="usage-iast">ātmaiva satyam.</div>
+    <div class="usage-meaning lang-en">The Self alone is real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्माच सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सत्यम्</span>
+    <span class="word-iast">satyam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  
+  <p class="word-meaning lang-en">truth, the true</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य</p>
+  <div class="word-usage">
+    <div class="deva">सत्यं वदति।</div>
+    <div class="usage-iast">satyaṃ vadati.</div>
+    <div class="usage-meaning lang-en">He speaks truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सत्य बोलतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अपि</span>
+    <span class="word-iast">api</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  <div class="word-form">In this verse: अपि</div>
+  <p class="word-meaning lang-en">also, even</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ही; अपि</p>
+  <div class="word-usage">
+    <div class="deva">स अपि।</div>
+    <div class="usage-iast">sa api.</div>
+    <div class="usage-meaning lang-en">He also.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनृतम्</span>
+    <span class="word-iast">anṛtam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, accusative singular</span></div>
+  <div class="word-form">In this verse: अनृतम्</div>
+  <p class="word-meaning lang-en">untruth, falsehood</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनृत; असत्य</p>
+  <div class="word-usage">
+    <div class="deva">अनृतं त्यजति।</div>
+    <div class="usage-iast">anṛtaṃ tyajati.</div>
+    <div class="usage-meaning lang-en">He abandons untruth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो असत्य टाकतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राज्ञः</span>
+    <span class="word-iast">prājñaḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Prajna</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राज्ञ</p>
+  <div class="word-usage">
+    <div class="deva">प्राज्ञः निद्रां याति।</div>
+    <div class="usage-iast">prājñaḥ nidrāṃ yāti.</div>
+    <div class="usage-meaning lang-en">Prajna enters sleep.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राज्ञ निद्रेत जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किञ्चन</span>
+    <span class="word-iast">kiñcana</span>
+  </div>
+  <div><span class="word-grammar">indeclinable pronoun</span></div>
+  
+  <p class="word-meaning lang-en">anything at all, anything whatever</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काहीही</p>
+  <div class="word-usage">
+    <div class="deva">किञ्चन न जानाति।</div>
+    <div class="usage-iast">kiñcana na jānāti.</div>
+    <div class="usage-meaning lang-en">He knows nothing at all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो काहीही जाणत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संवेत्ति</span>
+    <span class="word-iast">saṃvetti</span>
+  </div>
+  <div><span class="word-grammar">verb, root √vid (sam-), present 3rd singular</span></div>
+  
+  <p class="word-meaning lang-en">knows, perceives, understands</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संवेत्ति; जाणतो</p>
+  <div class="word-usage">
+    <div class="deva">संवेत्ति तत्त्वम्।</div>
+    <div class="usage-iast">saṃvetti tattvam.</div>
+    <div class="usage-meaning lang-en">He knows the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो तत्त्व जाणतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुर्यम्</span>
+    <span class="word-iast">turyam</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Turiya, the Fourth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुर्य</p>
+  <div class="word-usage">
+    <div class="deva">तुर्यं शान्तम्।</div>
+    <div class="usage-iast">turyaṃ śāntam.</div>
+    <div class="usage-meaning lang-en">Turiya is peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुर्य शांत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तत्</span>
+    <span class="word-iast">tat</span>
+  </div>
+  <div><span class="word-grammar">pronoun, neuter, nominative singular</span></div>
+  <div class="word-form">In this verse: तत्-</div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते</p>
+  <div class="word-usage">
+    <div class="deva">तत् सत्यम्।</div>
+    <div class="usage-iast">tat satyam.</div>
+    <div class="usage-meaning lang-en">That is true.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर्वदृक्</span>
+    <span class="word-iast">sarvadṛk</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सर्वदृक्-</div>
+  <p class="word-meaning lang-en">all-seeing, seer of all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वदृक्; सर्व पाहणारा</p>
+  <div class="word-usage">
+    <div class="deva">सर्वदृक् आत्मा।</div>
+    <div class="usage-iast">sarvadṛk ātmā.</div>
+    <div class="usage-meaning lang-en">The Self is all-seeing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा सर्वदृक् आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सदा</span>
+    <span class="word-iast">sadā</span>
+  </div>
+  <div><span class="word-grammar">indeclinable adverb</span></div>
+  
+  <p class="word-meaning lang-en">ever, always</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सदा; नेहमी</p>
+  <div class="word-usage">
+    <div class="deva">सदा पश्यति।</div>
+    <div class="usage-iast">sadā paśyati.</div>
+    <div class="usage-meaning lang-en">He ever sees.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो सदा पाहतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Do not mistake deep sleep for enlightenment. Sleep knows nothing; Turiya knows all — not by gathering facts but by being the light in which facts appear. The test of the Fourth is not blankness but unbroken seeing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सुषुप्तीला ज्ञान समजण्याची चूक करू नका. सुषुप्ती काहीही जाणत नाही; तुरीय सर्व जाणतो — तथ्ये गोळा करून नाही तर तथ्ये ज्यात दिसतात तो प्रकाश होऊन. चौथ्याची कसोटी शून्यता नाही तर अखंड दृष्टी आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Adi Shankaracharya (Bhashya on the Karika) <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Shankara explains Prajna&#x27;s blindness: in sleep the seed of duality remains but nothing is distinguished, so Prajna knows neither self nor other, neither truth nor untruth. Turiya, by contrast, is sarva-drik, the ever-seer — not because it sees objects, but because its seeing is its nature and never sleeps.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य प्राज्ञाचे अंधत्व स्पष्ट करतात: सुषुप्तीत द्वैताचे बीज राहते पण काहीही वेगळे ओळखले जात नाही, म्हणून प्राज्ञ स्वतःला वा इतरांना, सत्य वा असत्य काहीही जाणत नाही. याउलट तुरीय सर्वदृक् आहे, नित्य पाहणारा — वस्तू पाहतो म्हणून नाही, तर पाहणे हाच त्याचा स्वभाव आहे आणि तो कधीही झोपत नाही.</p></div></div><div class="commentary"><div class="src">Swami Nikhilananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilananda renders the contrast as the verse&#x27;s whole argument: Prajna knows nothing at all; Turiya is ever existent and all-seeing. Ignorance and omniscience sit side by side in this one verse.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद विरोधालाच श्लोकाचा संपूर्ण युक्तिवाद मानतात: प्राज्ञ काहीही जाणत नाही; तुरीय नित्य अस्तित्ववान आणि सर्वदर्शी आहे. अज्ञान आणि सर्वज्ञता या एकाच श्लोकात शेजारी बसतात.</p></div></div><div class="commentary"><div class="src">Swami Gambhirananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gambhirananda notes the word &#x27;sada&#x27;, ever: Turiya&#x27;s seeing has no off-state — waking, dream and sleep are its modes of appearing, never interruptions of its sight.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गंभीरानंद &#x27;सदा&#x27; शब्दावर लक्ष देतात, नित्य: तुरीयाचे पाहणे कधीही बंद होत नाही — जागृती, स्वप्न आणि सुषुप्ती ही त्याच्या प्रकटीकरणाची रूपे आहेत, त्याच्या दृष्टीत खंड नाहीत.</p></div></div>
+
+<div class="pagenav"><a href="karika-11.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Karika 1.11</div></a><a class="next" href="karika-13.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Karika 1.13</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

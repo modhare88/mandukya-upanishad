@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 7 — Māṇḍūkya Upaniṣad: “नान्तःप्रज्ञं न बहिःप्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं न प्रज्ञं नाप्रज्ञम्…” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Mantra 7 — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Māṇḍūkya Upaniṣad</a><span>&rsaquo;</span>
+  <span class="here">Mantra 7</span>
+</div>
+<h1>Mantra 7</h1>
+<div class="recnote"><b>Related.</b> <a href="../agama-prakarana/karika-10.html">Agama 10</a>, <a href="../agama-prakarana/karika-11.html">Agama 11</a>, <a href="../agama-prakarana/karika-12.html">Agama 12</a>, <a href="../agama-prakarana/karika-13.html">Agama 13</a>, <a href="../agama-prakarana/karika-14.html">Agama 14</a>, <a href="../agama-prakarana/karika-15.html">Agama 15</a>, <a href="../agama-prakarana/karika-16.html">Agama 16</a>, <a href="../agama-prakarana/karika-17.html">Agama 17</a>, <a href="../agama-prakarana/karika-18.html">Agama 18</a></div><div class="recnote"><b>Textual note.</b> <span class="lang-en">Reading variant: some editions read adṛśyam (unseen, from the root dṛś) where the text followed here reads adṛṣṭam (unseen, from dṛṣṭa); the sense is identical. The compound is also printed as śivam advaitam in some editions for the sandhi form śivamadvaitam used here.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>पाठभेद: येथे अनुसरलेल्या पाठात अदृष्टम् (न दिसणारे, दृष्ट या धातूपासून) असे असताना काही आवृत्त्यांमध्ये अदृश्यम् (न दिसणारे, दृश् या धातूपासून) असे वाचले जाते; अर्थ सारखाच आहे. येथे वापरलेल्या शिवमद्वैतम् या संधी-रूपाऐवजी काही आवृत्त्यांमध्ये शिवम् अद्वैतम् असेही छापलेले आढळते.</span></div>
+<p class="meta">Māṇḍūkya Upaniṣad &middot; माण्डूक्योपनिषत्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">नान्तःप्रज्ञं न बहिःप्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं न प्रज्ञं नाप्रज्ञम्। अदृष्टमव्यवहार्यमग्राह्यमलक्षणमचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसारं प्रपञ्चोपशमं शान्तं शिवमद्वैतं चतुर्थं मन्यन्ते स आत्मा स विज्ञेयः॥७॥</div>
+  <div class="verse-iast">nāntaḥprajñaṃ na bahiḥprajñaṃ nobhayataḥprajñaṃ na prajñānaghanaṃ na prajñaṃ nāprajñam. adṛṣṭam avyavahāryam agrāhyam alakṣaṇam acintyam avyapadeśyam ekātmapratyayasāraṃ prapañcopaśamaṃ śāntaṃ śivam advaitaṃ caturthaṃ manyante sa ātmā sa vijñeyaḥ..7..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">न अन्तःप्रज्ञम् न बहिःप्रज्ञम् न उभयतःप्रज्ञम् न प्रज्ञानघनम् न प्रज्ञम् न अप्रज्ञम् अदृष्टम् अव्यवहार्यम् अग्राह्यम् अलक्षणम् अचिन्त्यम् अव्यपदेश्यम् एकात्मप्रत्ययसारम् प्रपञ्चोपशमम् शान्तम् शिवम् अद्वैतम् चतुर्थम् मन्यन्ते सः आत्मा सः विज्ञेयः</div><div class="vig-iast">na antaḥprajñam na bahiḥprajñam na ubhayataḥprajñam na prajñānaghanam na prajñam na aprajñam adṛṣṭam avyavahāryam agrāhyam alakṣaṇam acintyam avyapadeśyam ekātmapratyayasāram prapañcopaśamam śāntam śivam advaitam caturtham manyante saḥ ātmā saḥ vijñeyaḥ</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">न अन्तःप्रज्ञम् न बहिःप्रज्ञम् न उभयतःप्रज्ञम् न प्रज्ञानघनम् न प्रज्ञम् न अप्रज्ञम् अदृष्टम् अव्यवहार्यम् अग्राह्यम् अलक्षणम् अचिन्त्यम् अव्यपदेश्यम् एकात्मप्रत्ययसारम् प्रपञ्चोपशमम् शान्तम् शिवम् अद्वैतम् चतुर्थम् मन्यन्ते। सः आत्मा (अस्ति)। सः विज्ञेयः (अस्ति)॥</div><div class="vig-iast">na antaḥprajñam na bahiḥprajñam na ubhayataḥprajñam na prajñānaghanam na prajñam na aprajñam adṛṣṭam avyavahāryam agrāhyam alakṣaṇam acintyam avyapadeśyam ekātmapratyayasāram prapañcopaśamam śāntam śivam advaitam caturtham manyante | saḥ ātmā (asti) | saḥ vijñeyaḥ (asti) ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>They consider the Fourth to be that which is not inwardly conscious, not outwardly conscious, not conscious of both, not a mass of consciousness, not conscious, not unconscious; unseen, beyond transaction, ungraspable, without mark, unthinkable, indescribable, whose essence is the conviction of oneness with the Self, the cessation of phenomena, peaceful, auspicious, non-dual. That is the Self; that is to be known.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चतुर्थाला ते असे मानतात — जो अंतःप्रज्ञ नाही, बहिःप्रज्ञ नाही, उभयतःप्रज्ञ नाही, प्रज्ञानघन नाही, प्रज्ञ नाही, अप्रज्ञ नाही; अदृष्ट, अव्यवहार्य, अग्राह्य, अलक्षण, अचिन्त्य, अव्यपदेश्य, एकात्मप्रत्ययसार, प्रपंचोपशम, शांत, शिव, अद्वैत. तोच आत्मा आहे; तोच जाणावयाचा आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">न</span>
+    <span class="word-iast">na</span>
+  </div>
+  <div><span class="word-grammar">negative particle, indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाही, न</p>
+  <div class="word-usage">
+    <div class="deva">न अन्तःप्रज्ञं न बहिःप्रज्ञं तुरीयम्।</div>
+    <div class="usage-iast">na antaḥprajñaṃ na bahiḥprajñaṃ turīyam.</div>
+    <div class="usage-meaning lang-en">Turīya is neither inwardly conscious nor outwardly conscious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुरीय अंतःप्रज्ञही नाही, बहिःप्रज्ञही नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तःप्रज्ञम्</span>
+    <span class="word-iast">antaḥprajñam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">inwardly conscious (as in dream)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अंतःप्रज्ञ (स्वप्नाप्रमाणे आत जाणणारा)</p>
+  <div class="word-usage">
+    <div class="deva">तैजसः अन्तःप्रज्ञम् उच्यते।</div>
+    <div class="usage-iast">taijasaḥ antaḥprajñam ucyate.</div>
+    <div class="usage-meaning lang-en">Taijasa is called inwardly conscious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तैजसाला अंतःप्रज्ञ म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहिःप्रज्ञम्</span>
+    <span class="word-iast">bahiḥprajñam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">outwardly conscious (as in waking)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बहिःप्रज्ञ (जागृतीप्रमाणे बाहेर जाणणारा)</p>
+  <div class="word-usage">
+    <div class="deva">विश्वः बहिःप्रज्ञम् उच्यते।</div>
+    <div class="usage-iast">viśvaḥ bahiḥprajñam ucyate.</div>
+    <div class="usage-meaning lang-en">Viśva is called outwardly conscious.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विश्वाला बहिःप्रज्ञ म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उभयतःप्रज्ञम्</span>
+    <span class="word-iast">ubhayataḥprajñam</span>
+  </div>
+  <div><span class="word-grammar">compound adjective, neuter, nominative singular (ubhayatas-prajña)</span></div>
+  
+  <p class="word-meaning lang-en">conscious of both (inward and outward)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उभयतःप्रज्ञ (आत व बाहेर दोन्ही जाणणारा)</p>
+  <div class="word-usage">
+    <div class="deva">उभयतःप्रज्ञं किमपि न तुरीयम्।</div>
+    <div class="usage-iast">ubhayataḥprajñaṃ kim api na turīyam.</div>
+    <div class="usage-meaning lang-en">Nothing conscious of both is Turīya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उभयतःप्रज्ञ असे काहीही तुरीय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञानघनम्</span>
+    <span class="word-iast">prajñānaghanam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">a mass of consciousness (as in deep sleep)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्ञानघन (सुषुप्तीप्रमाणे चेतनेचा घन)</p>
+  <div class="word-usage">
+    <div class="deva">प्राज्ञः प्रज्ञानघनम् उच्यते।</div>
+    <div class="usage-iast">prājñaḥ prajñānaghanam ucyate.</div>
+    <div class="usage-meaning lang-en">Prājña is called a mass of consciousness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राज्ञाला प्रज्ञानघन म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रज्ञम्</span>
+    <span class="word-iast">prajñam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">conscious, (mere) consciousness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रज्ञ, (केवळ) चेतना</p>
+  <div class="word-usage">
+    <div class="deva">प्रज्ञं तुरीयं न भवति।</div>
+    <div class="usage-iast">prajñaṃ turīyaṃ na bhavati.</div>
+    <div class="usage-meaning lang-en">Mere consciousness (of an object) is not Turīya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवळ (विषयाची) चेतना तुरीय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्रज्ञम्</span>
+    <span class="word-iast">aprajñam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-prajña)</span></div>
+  
+  <p class="word-meaning lang-en">unconscious, non-conscious</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अप्रज्ञ, चेतनाहीन</p>
+  <div class="word-usage">
+    <div class="deva">अप्रज्ञं जडं तुरीयं न।</div>
+    <div class="usage-iast">aprajñaṃ jaḍaṃ turīyaṃ na.</div>
+    <div class="usage-meaning lang-en">The insentient is not Turīya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जड अप्रज्ञ तुरीय नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अदृष्टम्</span>
+    <span class="word-iast">adṛṣṭam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-dṛṣṭa)</span></div>
+  
+  <p class="word-meaning lang-en">unseen (by any sense organ)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अदृष्ट, कोणत्याही इंद्रियाने न दिसणारे</p>
+  <div class="word-usage">
+    <div class="deva">अदृष्टम् आत्मानं ध्यायेत्।</div>
+    <div class="usage-iast">adṛṣṭam ātmānaṃ dhyāyet.</div>
+    <div class="usage-meaning lang-en">One should meditate on the unseen Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अदृष्ट आत्म्याचे ध्यान करावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यवहार्यम्</span>
+    <span class="word-iast">avyavahāryam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-vyavahārya)</span></div>
+  
+  <p class="word-meaning lang-en">beyond transaction, not an object of ordinary dealings</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यवहार्य, व्यवहाराच्या पलीकडचे</p>
+  <div class="word-usage">
+    <div class="deva">अव्यवहार्यम् ब्रह्म वाचा नोच्यते।</div>
+    <div class="usage-iast">avyavahāryam brahma vācā nocyate.</div>
+    <div class="usage-meaning lang-en">Transactionless Brahman is not spoken by words.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यवहार्य ब्रह्म वाणीने सांगता येत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्राह्यम्</span>
+    <span class="word-iast">agrāhyam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-grāhya)</span></div>
+  
+  <p class="word-meaning lang-en">ungraspable, not to be seized by mind or senses</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्राह्य, मनाने किंवा इंद्रियांनी न पकडता येणारे</p>
+  <div class="word-usage">
+    <div class="deva">अग्राह्यम् आत्मतत्त्वं मनसा न गृह्यते।</div>
+    <div class="usage-iast">agrāhyam ātmatattvaṃ manasā na gṛhyate.</div>
+    <div class="usage-meaning lang-en">The ungraspable reality of the Self is not seized by the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्राह्य आत्मतत्त्व मनाने पकडले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अलक्षणम्</span>
+    <span class="word-iast">alakṣaṇam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-lakṣaṇa)</span></div>
+  
+  <p class="word-meaning lang-en">without mark, uninferable, having no distinguishing sign</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अलक्षण, कोणतेही चिन्ह नसलेले</p>
+  <div class="word-usage">
+    <div class="deva">अलक्षणम् ब्रह्म लिङ्गेन न ज्ञायते।</div>
+    <div class="usage-iast">alakṣaṇam brahma liṅgena na jñāyate.</div>
+    <div class="usage-meaning lang-en">Markless Brahman is not known by a sign.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अलक्षण ब्रह्म चिन्हाने जाणले जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अचिन्त्यम्</span>
+    <span class="word-iast">acintyam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-cintya)</span></div>
+  
+  <p class="word-meaning lang-en">unthinkable</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचिन्त्य, विचारांच्या पलीकडचे</p>
+  <div class="word-usage">
+    <div class="deva">अचिन्त्यम् तत्त्वं तर्केण न सिध्यति।</div>
+    <div class="usage-iast">acintyam tattvaṃ tarkeṇa na sidhyati.</div>
+    <div class="usage-meaning lang-en">The unthinkable reality is not established by reasoning.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अचिन्त्य तत्त्व तर्काने सिद्ध होत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अव्यपदेश्यम्</span>
+    <span class="word-iast">avyapadeśyam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-vyapadeśya)</span></div>
+  
+  <p class="word-meaning lang-en">indescribable, incapable of designation</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यपदेश्य, नावाने सांगता न येणारे</p>
+  <div class="word-usage">
+    <div class="deva">अव्यपदेश्यम् आत्मानं शब्दाः न स्पृशन्ति।</div>
+    <div class="usage-iast">avyapadeśyam ātmānaṃ śabdāḥ na spṛśanti.</div>
+    <div class="usage-meaning lang-en">Words do not touch the indescribable Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अव्यपदेश्य आत्म्याला शब्द स्पर्श करत नाहीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एकात्मप्रत्ययसारम्</span>
+    <span class="word-iast">ekātmapratyayasāram</span>
+  </div>
+  <div><span class="word-grammar">compound noun, neuter, nominative singular (eka-ātma-pratyaya-sāra)</span></div>
+  
+  <p class="word-meaning lang-en">whose essence is the conviction of oneness with the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकात्मप्रत्यय हेच ज्याचे सार आहे असे</p>
+  <div class="word-usage">
+    <div class="deva">एकात्मप्रत्ययसारं तुरीयं विद्धि।</div>
+    <div class="usage-iast">ekātmapratyayasāraṃ turīyaṃ viddhi.</div>
+    <div class="usage-meaning lang-en">Know Turīya as that whose essence is the conviction of Self-oneness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एकात्मप्रत्ययसार तुरीय आहे असे जाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रपञ्चोपशमम्</span>
+    <span class="word-iast">prapañcopaśamam</span>
+  </div>
+  <div><span class="word-grammar">compound noun, masculine, nominative singular (prapañca-upaśama)</span></div>
+  
+  <p class="word-meaning lang-en">the cessation of phenomena, of the manifold world</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रपंचोपशम, दृश्य जगाचा उपशम</p>
+  <div class="word-usage">
+    <div class="deva">प्रपञ्चोपशमं शान्तिः एव।</div>
+    <div class="usage-iast">prapañcopaśamaṃ śāntiḥ eva.</div>
+    <div class="usage-meaning lang-en">The cessation of phenomena is itself peace.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रपंचोपशम हीच शांती आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शान्तम्</span>
+    <span class="word-iast">śāntam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">peaceful, tranquil, unchanging</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांत, निश्चल</p>
+  <div class="word-usage">
+    <div class="deva">शान्तं ब्रह्म सर्वदा शान्तम्।</div>
+    <div class="usage-iast">śāntaṃ brahma sarvadā śāntam.</div>
+    <div class="usage-meaning lang-en">Peaceful Brahman is ever peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शांत ब्रह्म सदैव शांत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">शिवम्</span>
+    <span class="word-iast">śivam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">auspicious, benign, blissful</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शिव, मंगलमय, कल्याणकारी</p>
+  <div class="word-usage">
+    <div class="deva">शिवम् अद्वैतं चतुर्थम्।</div>
+    <div class="usage-iast">śivam advaitaṃ caturtham.</div>
+    <div class="usage-meaning lang-en">The Fourth is auspicious and non-dual.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चतुर्थ शिव व अद्वैत आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अद्वैतम्</span>
+    <span class="word-iast">advaitam</span>
+  </div>
+  <div><span class="word-grammar">adjective, neuter, nominative singular (a-dvaita)</span></div>
+  
+  <p class="word-meaning lang-en">non-dual, without a second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैत, द्वितीयरहित</p>
+  <div class="word-usage">
+    <div class="deva">अद्वैतं ब्रह्म एव सत्यम्।</div>
+    <div class="usage-iast">advaitaṃ brahma eva satyam.</div>
+    <div class="usage-meaning lang-en">Non-dual Brahman alone is real.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अद्वैत ब्रह्मच सत्य आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चतुर्थम्</span>
+    <span class="word-iast">caturtham</span>
+  </div>
+  <div><span class="word-grammar">ordinal adjective, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Fourth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चतुर्थ, चौथा</p>
+  <div class="word-usage">
+    <div class="deva">चतुर्थं मन्यन्ते तुरीयम्।</div>
+    <div class="usage-iast">caturthaṃ manyante turīyam.</div>
+    <div class="usage-meaning lang-en">They consider the Fourth to be Turīya.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चतुर्थाला तुरीय मानतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन्यन्ते</span>
+    <span class="word-iast">manyante</span>
+  </div>
+  <div><span class="word-grammar">verb, root √man, present 3rd person plural</span></div>
+  
+  <p class="word-meaning lang-en">they consider, they think</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते मानतात</p>
+  <div class="word-usage">
+    <div class="deva">ज्ञाः चतुर्थं मन्यन्ते आत्मानम्।</div>
+    <div class="usage-iast">jñāḥ caturthaṃ manyante ātmānam.</div>
+    <div class="usage-meaning lang-en">The wise consider the Fourth to be the Self.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी चतुर्थाला आत्मा मानतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">that (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स आत्मा स विज्ञेयः।</div>
+    <div class="usage-iast">sa ātmā sa vijñeyaḥ.</div>
+    <div class="usage-meaning lang-en">That is the Self; that is to be known.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्मा आहे; तो जाणावयाचा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मा</span>
+    <span class="word-iast">ātmā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">स आत्मा सर्वेषां हृदि।</div>
+    <div class="usage-iast">sa ātmā sarveṣāṃ hṛdi.</div>
+    <div class="usage-meaning lang-en">That Self is in the heart of all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आत्मा सर्वांच्या हृदयात आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विज्ञेयः</span>
+    <span class="word-iast">vijñeyaḥ</span>
+  </div>
+  <div><span class="word-grammar">gerundive adjective, masculine, nominative singular (vi-jñeya)</span></div>
+  
+  <p class="word-meaning lang-en">to be known, to be realised</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणावयाचा, साक्षात्कार करावयाचा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा विज्ञेयः इति उपनिषत्।</div>
+    <div class="usage-iast">ātmā vijñeyaḥ iti upaniṣat.</div>
+    <div class="usage-meaning lang-en">The Self is to be known, says the Upaniṣad.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा जाणावयाचा आहे असे उपनिषद सांगते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Turīya is not a fourth experience to add to the other three; it is the awareness that is already present in all three and is none of them. The mantra therefore describes it by what it is not, and then by peace, auspiciousness and non-duality — and ends with an imperative: know it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुरीय हा इतर तीन अनुभवांत भर घालण्याचा चौथा अनुभव नाही; तर तो तिन्हीतही आधीच उपस्थित असलेला व तिन्ही नसलेला बोध आहे. त्यामुळे मंत्र त्याचे वर्णन ते काय नाही याने करतो आणि मग शांती, शिवत्व व अद्वैत याने करतो — आणि शेवटी आज्ञा देतो: ते जाण.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gauḍapāda Kārikā (Āgama Prakaraṇa 1.10–1.18) <span class="meta">(Advaita · karika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gauḍapāda&#x27;s kārikās on Turīya insist that Viśva and Taijasa are bound by cause and effect and Prājña by cause alone, but neither cause nor effect exists in Turīya; Prājña knows nothing, while Turīya is ever the all-seer, free even of seed-sleep.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गौडपादांच्या तुरीयावरील कारिका सांगतात की विश्व व तैजस कार्य-कारणाने बद्ध आहेत, प्राज्ञ केवळ कारणाने बद्ध आहे, पण तुरीयात कार्य-कारणच नाही; प्राज्ञ काही जाणत नाही, तर तुरीय सदैव सर्वदृक् आहे, बीजनिद्रेपासूनही मुक्त आहे.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara defends the long negation: it is not futile, because just as the rope is known by negating the snake, the Self abiding in the three states is established as Turīya by negating each state&#x27;s mode of knowing. The positive epithets then follow — unseen yet the seer, peaceful, auspicious, non-dual — and the mantra ends with the injunction: that Self is to be known.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य दीर्घ निषेधाचे समर्थन करतात: तो व्यर्थ नाही, कारण सापाचा निषेध करून दोरी जशी जाणली जाते, तसे प्रत्येक अवस्थेच्या ज्ञानपद्धतीचा निषेध करून तीन अवस्थांत असलेला आत्माच तुरीय म्हणून स्थापित होतो. मग सकारात्मक विशेषणे येतात — अदृश्य पण द्रष्टा, शांत, शिव, अद्वैत — आणि शेवटी आज्ञा: तो आत्मा जाणावा.</p></div></div><div class="commentary"><div class="src">Ānandagiri Ṭīkā on Śaṅkara <span class="meta">(Advaita · tika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri explains ekātmapratyayasāra: Turīya&#x27;s only &#x27;proof&#x27; is the unbroken &#x27;I&#x27;-conviction running through waking, dream and sleep — no inference or perception can grasp what is the grasper of all.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी एकात्मप्रत्ययसार स्पष्ट करतात: तुरीयाचा एकमेव &#x27;पुरावा&#x27; म्हणजे जागृती, स्वप्न व झोप यांमधून अखंड चालणारी &#x27;मी&#x27; ही प्रतीती — सर्वांच्या ग्रहीत्याला अनुमान किंवा प्रत्यक्ष पकडू शकत नाही.</p></div></div><div class="commentary"><div class="src">Madhvācārya <span class="meta">(Dvaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Madhva reads Turīya as the Supreme Person, Viṣṇu: He is called śiva because He is free of suffering and full of bliss, and advaita because no misconception — no second, erroneous notion — stands beside Hari, who destroys duality&#x27;s error.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य तुरीयाला परमपुरुष विष्णू मानतात: दुःखरहित व आनंदपूर्ण असल्यामुळे त्यांना शिव म्हणतात आणि हरीसमोर कोणतीही भ्रांत धारणा — कोणतेही द्वितीय — उरत नाही म्हणून अद्वैत म्हणतात.</p></div></div><div class="commentary"><div class="src">Raṅga Rāmānuja (Prakāśikā) <span class="meta">(Vishishtadvaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Raṅga Rāmānuja reads Turīya as the Self&#x27;s state of contact with Vāsudeva: inexpressible and beyond designation, it is sajātīya-dvitīya-rahita — without a second of the same kind — and floods the soul with tranquillity and bliss while preserving its distinct service of the Lord.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रंग रामानुज तुरीयाला वासुदेवाच्या संपर्कातील आत्म्याची अवस्था मानतात: अवर्णनीय व अव्यपदेश्य, ती सजातीय-द्वितीय-रहित आहे — त्याच जातीचे दुसरे काही नाही — आणि जीवाचे भगवंताप्रती वेगळे सेवाभाव टिकवून त्याला शांती व आनंदाने भरून टाकते.</p></div></div><div class="commentary"><div class="src">Swami Gambhirananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gambhirānanda renders mantra 7 as the Upaniṣad&#x27;s crown: the Fourth, thought of through a chain of negations and then affirmed as cessation of phenomena, peaceful, auspicious and non-dual, is the Self to be known.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गंभीरानंद सातव्या मंत्राला उपनिषदाचा मुकुट मानतात: निषेधांच्या साखळीतून चिंतिलेला व मग प्रपंचोपशम, शांत, शिव, अद्वैत म्हणून प्रतिपादलेला चतुर्थ हाच जाणावयाचा आत्मा आहे.</p></div></div><div class="commentary"><div class="src">Swami Nikhilananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilānanda emphasises that the negations protect the student from mistaking any state for the Self: neither waking, dream, sleep, nor any mixture of them is Turīya, which is known only when all three are seen through.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद सांगतात की निषेध विद्यार्थ्याला कोणत्याही अवस्थेला आत्मा समजण्यापासून वाचवतात: जागृती, स्वप्न, झोप किंवा त्यांचे कोणतेही मिश्रण तुरीय नाही; तिन्ही ओलांडून पाहिल्यावरच तुरीय जाणले जाते.</p></div></div><div class="commentary"><div class="src">Swami Chinmayananda <span class="meta">(Advaita · modern exposition)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda teaches mantra 7 as neti neti in practice: strip away outward-knowing, inward-knowing, both, mass-consciousness, knowing and non-knowing, and what remains — unseen, ungraspable, peaceful — is yourself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद सातव्या मंत्राला प्रत्यक्ष नेति नेति म्हणून शिकवतात: बहिःप्रज्ञ, अंतःप्रज्ञ, उभय, प्रज्ञानघन, प्रज्ञ व अप्रज्ञ काढून टाका आणि जे उरते — अदृश्य, अग्राह्य, शांत — तेच तुम्ही आहात.</p></div></div><div class="commentary"><div class="src">Swami Krishnananda <span class="meta">(Advaita · modern exposition)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇānanda points out that the mantra&#x27;s final words are a command, not a description: sa vijñeyaḥ — &#x27;that is to be known&#x27; — turns the whole metaphysical analysis into a task for the hearer here and now.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्णानंद सांगतात की मंत्राचे शेवटचे शब्द वर्णन नसून आज्ञा आहेत: &#x27;स विज्ञेयः&#x27; — &#x27;तो जाणावा&#x27; — हे संपूर्ण तत्त्वचिंतन ऐकणाऱ्यासाठी येथे व आत्ताचे कार्य बनवते.</p></div></div>
+
+<div class="pagenav"><a href="mantra-6.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 6</div></a><a class="next" href="mantra-8.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 8</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

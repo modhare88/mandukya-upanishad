@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mantra 8 — Māṇḍūkya Upaniṣad: “सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति॥८॥” — English and Marathi translation, word-by-word analysis and commentary. Māṇḍūkya Upaniṣad Study.">
+<title>Mantra 8 — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html">Mandukya</a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Māṇḍūkya Upaniṣad</a><span>&rsaquo;</span>
+  <span class="here">Mantra 8</span>
+</div>
+<h1>Mantra 8</h1>
+
+<p class="meta">Māṇḍūkya Upaniṣad &middot; माण्डूक्योपनिषत्</p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">सोऽयमात्माध्यक्षरमोङ्कारोऽधिमात्रं पादा मात्रा मात्राश्च पादा अकार उकारो मकार इति॥८॥</div>
+  <div class="verse-iast">so &#x27;yam ātmādhyakṣaram oṅkāro &#x27;dhimātraṃ pādā mātrā mātrāś ca pādā akāra ukāro makāra iti..8..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सः अयम् आत्मा अधि अक्षरम् ओङ्कारः अधि मात्रम् पादाः मात्राः च पादाः अकारः उकारः मकारः इति</div><div class="vig-iast">saḥ ayam ātmā adhi akṣaram oṅkāraḥ adhi mātram pādāḥ mātrāḥ ca pādāḥ akāraḥ ukāraḥ makāraḥ iti</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सः अयम् आत्मा अक्षरम् अधि ओङ्कारः (अस्ति)। मात्रम् अधि पादाः मात्राः (सन्ति)। मात्राः च पादाः (सन्ति)। अकारः उकारः मकारः इति॥</div><div class="vig-iast">saḥ ayam ātmā akṣaram adhi oṅkāraḥ (asti) | mātram adhi pādāḥ mātrāḥ (santi) | mātrāḥ ca pādāḥ (santi) | akāraḥ ukāraḥ makāraḥ iti ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>This same Self, from the standpoint of the syllable, is Om; from the standpoint of the measures, the quarters are the measures and the measures are the quarters: namely A, U, M.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हाच आत्मा अक्षराच्या दृष्टीने ॐ आहे; मात्रांच्या दृष्टीने पाद ही मात्राच आहेत आणि मात्रा ही पादच आहेत: म्हणजे अकार, उकार, मकार.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative singular</span></div>
+  <div class="word-form">In this verse: सोऽयम् (before अयम्)</div>
+  <p class="word-meaning lang-en">that same (one)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोच</p>
+  <div class="word-usage">
+    <div class="deva">सः अयम् आत्मा ओङ्कारः।</div>
+    <div class="usage-iast">saḥ ayam ātmā oṅkāraḥ.</div>
+    <div class="usage-meaning lang-en">That same Self is Oṅkāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तोच आत्मा ॐकार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अयम्</span>
+    <span class="word-iast">ayam</span>
+  </div>
+  <div><span class="word-grammar">demonstrative pronoun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">this (one here)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा</p>
+  <div class="word-usage">
+    <div class="deva">अयम् आत्मा ब्रह्म।</div>
+    <div class="usage-iast">ayam ātmā brahma.</div>
+    <div class="usage-meaning lang-en">This Self is Brahman.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हा आत्मा ब्रह्म आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आत्मा</span>
+    <span class="word-iast">ātmā</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the Self</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मा ओङ्कारेण ज्ञायते।</div>
+    <div class="usage-iast">ātmā oṅkāreṇa jñāyate.</div>
+    <div class="usage-meaning lang-en">The Self is known through Oṅkāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा ॐकाराद्वारे जाणला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अधि</span>
+    <span class="word-iast">adhi</span>
+  </div>
+  <div><span class="word-grammar">preposition/prefix, indeclinable</span></div>
+  
+  <p class="word-meaning lang-en">with reference to, concerning, over</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विषयी, संबंधी, वर</p>
+  <div class="word-usage">
+    <div class="deva">अधि अक्षरम् आत्मा ओङ्कारः।</div>
+    <div class="usage-iast">adhi akṣaram ātmā oṅkāraḥ.</div>
+    <div class="usage-meaning lang-en">With reference to the syllable, the Self is Oṅkāra.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षराविषयी आत्मा ॐकार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अक्षरम्</span>
+    <span class="word-iast">akṣaram</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">syllable, imperishable letter</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षर, अविनाशी वर्ण</p>
+  <div class="word-usage">
+    <div class="deva">अक्षरम् ॐ इति उक्तम्।</div>
+    <div class="usage-iast">akṣaram oṃ iti uktam.</div>
+    <div class="usage-meaning lang-en">The syllable is said to be Om.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अक्षर ॐ आहे असे सांगितले आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ओङ्कारः</span>
+    <span class="word-iast">oṅkāraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">Oṅkāra, the syllable Om</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐकार</p>
+  <div class="word-usage">
+    <div class="deva">ओङ्कारः प्रणवः उच्यते।</div>
+    <div class="usage-iast">oṅkāraḥ praṇavaḥ ucyate.</div>
+    <div class="usage-meaning lang-en">Oṅkāra is called praṇava.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐकाराला प्रणव म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मात्रम्</span>
+    <span class="word-iast">mātram</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">measure, mora, part (of a syllable)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मात्रा, अक्षराचा भाग</p>
+  <div class="word-usage">
+    <div class="deva">अधि मात्रम् पादाः मात्राः।</div>
+    <div class="usage-iast">adhi mātram pādāḥ mātrāḥ.</div>
+    <div class="usage-meaning lang-en">With reference to measures, the quarters are the measures.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मात्रांविषयी पाद ही मात्राच आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पादाः</span>
+    <span class="word-iast">pādāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">quarters</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाद (अनेकवचन)</p>
+  <div class="word-usage">
+    <div class="deva">पादाः चत्वारः आत्मनः।</div>
+    <div class="usage-iast">pādāḥ catvāraḥ ātmanaḥ.</div>
+    <div class="usage-meaning lang-en">The quarters of the Self are four.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याचे पाद चार आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मात्राः</span>
+    <span class="word-iast">mātrāḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine, nominative plural</span></div>
+  
+  <p class="word-meaning lang-en">measures, letters (of Om)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मात्रा (अनेकवचन)</p>
+  <div class="word-usage">
+    <div class="deva">मात्राः तिस्रः ओङ्कारस्य।</div>
+    <div class="usage-iast">mātrāḥ tisraḥ oṅkārasya.</div>
+    <div class="usage-meaning lang-en">The measures of Oṅkāra are three.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ॐकाराच्या मात्रा तीन आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">च</span>
+    <span class="word-iast">ca</span>
+  </div>
+  <div><span class="word-grammar">indeclinable conjunction</span></div>
+  
+  <p class="word-meaning lang-en">and</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आणि</p>
+  <div class="word-usage">
+    <div class="deva">पादाः च मात्राः च एकम्।</div>
+    <div class="usage-iast">pādāḥ ca mātrāḥ ca ekam.</div>
+    <div class="usage-meaning lang-en">Quarters and measures are one.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाद व मात्रा एकच आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकारः</span>
+    <span class="word-iast">akāraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the letter A</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकार, &#x27;अ&#x27; हे अक्षर</p>
+  <div class="word-usage">
+    <div class="deva">अकारः प्रथमा मात्रा।</div>
+    <div class="usage-iast">akāraḥ prathamā mātrā.</div>
+    <div class="usage-meaning lang-en">A is the first measure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकार ही प्रथम मात्रा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उकारः</span>
+    <span class="word-iast">ukāraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the letter U</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उकार, &#x27;उ&#x27; हे अक्षर</p>
+  <div class="word-usage">
+    <div class="deva">उकारः द्वितीया मात्रा।</div>
+    <div class="usage-iast">ukāraḥ dvitīyā mātrā.</div>
+    <div class="usage-meaning lang-en">U is the second measure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उकार ही द्वितीय मात्रा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मकारः</span>
+    <span class="word-iast">makāraḥ</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine, nominative singular</span></div>
+  
+  <p class="word-meaning lang-en">the letter M</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मकार, &#x27;म्&#x27; हे अक्षर</p>
+  <div class="word-usage">
+    <div class="deva">मकारः तृतीया मात्रा।</div>
+    <div class="usage-iast">makāraḥ tṛtīyā mātrā.</div>
+    <div class="usage-meaning lang-en">M is the third measure.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मकार ही तृतीय मात्रा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">इति</span>
+    <span class="word-iast">iti</span>
+  </div>
+  <div><span class="word-grammar">indeclinable particle</span></div>
+  
+  <p class="word-meaning lang-en">thus, namely (closing a list)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे, म्हणजे (यादीचा शेवट)</p>
+  <div class="word-usage">
+    <div class="deva">अकार उकार मकार इति।</div>
+    <div class="usage-iast">akāra ukāra makāra iti.</div>
+    <div class="usage-meaning lang-en">A, U, M — thus (the list ends).</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अकार, उकार, मकार — असे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad now turns its analysis into a practice. The Self you analysed in four quarters is the very sound you can chant: A, U, M. Meditation on Om is not symbolism for something else — it is the Self, heard.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>उपनिषद आता आपले विश्लेषण साधनेत बदलते. चार पादांत विश्लेषिलेला आत्मा हाच तुम्ही उच्चारू शकणारा ध्वनी आहे: अ, उ, म्. ॐ चे ध्यान हे दुसऱ्या कशाचे प्रतीक नाही — तो ऐकलेला आत्माच आहे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gauḍapāda Kārikā (Āgama Prakaraṇa 1.24–1.29) <span class="meta">(Advaita · karika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gauḍapāda closes the Āgama Prakaraṇa with this teaching: Om should be known quarter by quarter, and the quarters are undoubtedly the letters; the mind fixed on praṇava is fixed on fearless Brahman, and he who knows the measureless Om is a sage.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गौडपाद आगमप्रकरणाचा समारोप या शिकवणीने करतात: ॐ पादशः जाणावा आणि पाद ही अक्षरेच आहेत यात संशय नाही; प्रणवावर स्थिर झालेले मन निर्भय ब्रह्मावर स्थिर होते आणि अमात्र ॐ जाणणाराच मुनी आहे.</p></div></div><div class="commentary"><div class="src">Ādi Śaṅkarācārya <span class="meta">(Advaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Śaṅkara explains the two standpoints: adhyakṣaram means the Self viewed as the syllable, adhimātram means the same Self viewed as its measures; the quarters and the letters are mutually identical, so meditation on the letter is meditation on the quarter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>शंकराचार्य दोन दृष्टी स्पष्ट करतात: अध्यक्षरम् म्हणजे अक्षराच्या दृष्टीने पाहिलेला आत्मा, अधिमात्रम् म्हणजे त्याच आत्म्याला मात्रांच्या दृष्टीने पाहणे; पाद व अक्षरे परस्पर एकच आहेत, म्हणून अक्षराचे ध्यान हेच पादाचे ध्यान आहे.</p></div></div><div class="commentary"><div class="src">Ānandagiri Ṭīkā on Śaṅkara <span class="meta">(Advaita · tika)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri notes the precision of &#x27;iti&#x27;: the three letters are listed exhaustively — A, U, M — leaving no fourth letter, which is why the Fourth must be the measureless silence itself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी &#x27;इति&#x27; ची अचूकता सांगतात: तीन अक्षरे — अ, उ, म् — संपूर्णपणे मोजली आहेत, चौथे अक्षर उरत नाही; म्हणूनच चतुर्थ हा अमात्र मौनच असला पाहिजे.</p></div></div><div class="commentary"><div class="src">Madhvācārya <span class="meta">(Dvaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Madhva reads Om as the name that denotes Viṣṇu in all His quarters: the Self&#x27;s quarters are the Lord&#x27;s own manifestations, and their letters are His names, to be meditated on as the Lord Himself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मध्वाचार्य ॐ ला सर्व पादांत विष्णूचे वाचक नाम मानतात: आत्म्याचे पाद भगवंताचीच अभिव्यक्ती आहेत आणि त्यांची अक्षरे त्यांची नामे आहेत, ज्यांचे ध्यान भगवंताचेच ध्यान आहे.</p></div></div><div class="commentary"><div class="src">Raṅga Rāmānuja (Prakāśikā) <span class="meta">(Vishishtadvaita · bhashya)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Raṅga Rāmānuja reads the identity of quarters and letters as the identity of the Lord&#x27;s modes: as the Self&#x27;s states are modes of Brahman, so the letters are modes of praṇava, the name of Nārāyaṇa.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रंग रामानुज पाद व अक्षरांची एकता ही भगवंताच्या प्रकारांची एकता मानतात: आत्म्याच्या अवस्था ब्रह्माचे प्रकार आहेत, तशी अक्षरे नारायणाच्या नामरूप प्रणवाचे प्रकार आहेत.</p></div></div><div class="commentary"><div class="src">Swami Gambhirananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Gambhirānanda renders the hinge of the text: the same Self, from the standpoint of the syllable, is Om; from the standpoint of letters, the quarters are the letters and the letters are the quarters — A, U, M.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गंभीरानंद या ग्रंथाच्या सांध्याचे भाषांतर करतात: तोच आत्मा अक्षराच्या दृष्टीने ॐ आहे; मात्रांच्या दृष्टीने पाद ही अक्षरे आहेत आणि अक्षरे ही पाद आहेत — अ, उ, म्.</p></div></div><div class="commentary"><div class="src">Swami Nikhilananda (translation) <span class="meta">(Advaita · translation)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Nikhilānanda stresses that the mantra makes meditation practical: one need not chase an abstract Self; chanting Om and attending to its letters is attending to the quarters themselves.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>निखिलानंद सांगतात की हा मंत्र ध्यान व्यावहारिक बनवतो: अमूर्त आत्म्याचा पाठलाग करण्याची गरज नाही; ॐ चा जप व त्याच्या अक्षरांकडे लक्ष देणे म्हणजे पादांकडेच लक्ष देणे आहे.</p></div></div><div class="commentary"><div class="src">Swami Chinmayananda <span class="meta">(Advaita · modern exposition)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Chinmayānanda teaches this mantra as the map for Om-meditation: sound the A and feel waking, sound the U and feel dreaming, sound the M and feel deep sleep, and listen for the silence that follows — that is the Fourth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चिन्मयानंद या मंत्राला ॐ-ध्यानाचा नकाशा म्हणून शिकवतात: अ उच्चारा व जागृती अनुभवा, उ उच्चारा व स्वप्न अनुभवा, म् उच्चारा व सुषुप्ती अनुभवा आणि त्यानंतरच्या मौनाकडे ऐका — तेच चतुर्थ आहे.</p></div></div><div class="commentary"><div class="src">Swami Krishnananda <span class="meta">(Advaita · modern exposition)</span></div><div class="lang-en"><div class="trans-label">English</div><p>Kṛṣṇānanda observes that the mantra equates sound and consciousness: if the letters of Om are the quarters of the Self, then listening deeply to Om is listening deeply to oneself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कृष्णानंद सांगतात की हा मंत्र ध्वनी व चेतना यांची बरोबरी करतो: जर ॐ ची अक्षरे आत्म्याचे पाद आहेत, तर ॐ कडे खोलवर ऐकणे म्हणजे स्वतःकडे खोलवर ऐकणे आहे.</p></div></div>
+
+<div class="pagenav"><a href="mantra-7.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Mantra 7</div></a><a class="next" href="mantra-9.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mantra 9</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

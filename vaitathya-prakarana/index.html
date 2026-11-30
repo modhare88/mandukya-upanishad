@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaitathya Prakarana — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Mandukya</span><span class="bl-mr lang-mr">माण्डूक्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Vaitathya Prakaraṇa</span><span class="bl-mr lang-mr">वैतथ्य प्रकरण</span></span>
+</div>
+<h1><span class="bl-en lang-en">Vaitathya Prakaraṇa</span><span class="bl-mr lang-mr">वैतथ्य प्रकरण</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">वैतथ्यप्रकरणम्</div>
+<p class="meta">The Unreality of the Phenomenal World — the Waking/Dream Analogy &middot; 38 units</p>
+<div class="lang-en"><div class="trans-label">English</div><p>Gaudapada&#x27;s second prakarana proves by reason that the phenomenal world is unreal (vitatha, mithya). Dream objects are admittedly unreal, though vividly experienced, because they are seen within the body in a confined space and in too short a time; scripture confirms what reason shows. The same marks — being perceived, having a beginning and an end, being imagined by the mind — belong to waking objects too, so waking and dream are one in respect of unreality. The Self alone, imagining Itself by Its own maya, is real; knowing this, the sage fixes attention on non-duality and lives in the world without grasping.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गौडपादांचे दुसरे प्रकरण युक्तिवादाने सिद्ध करते की दृश्य जगत् असत्य (वितथ, मिथ्या) आहे. स्वप्नातील पदार्थ सर्वमान्यपणे असत्य आहेत — जरी ते स्पष्टपणे अनुभवले जातात — कारण ते शरीराच्या आत, मर्यादित जागेत आणि अत्यल्प वेळात दिसतात; युक्ती जे दाखवते त्याला श्रुती दुजोरा देते. तीच लक्षणे — दृश्य असणे, आदी व अंत असणे, मनाने कल्पिलेले असणे — जागरणातील पदार्थांनाही लागू होतात, म्हणून असत्यतेच्या बाबतीत जागरण व स्वप्न एकच आहेत. स्वतःच्या मायेने स्वतःचीच कल्पना करणारा आत्माच केवळ सत्य आहे; हे जाणून ज्ञानी आपले लक्ष अद्वैतावर स्थिर करतो आणि काहीही ग्रहण न करता जगात राहतो.</p></div>
+<div class="recnote lang-en"><b>About this Upaniṣad.</b> Māṇḍūkya is the shortest principal Upaniṣad (12 mantras, Atharvaveda, no. 6 in the Muktikā canon), with no teacher–student dialogue inside the text itself — it speaks directly about Om and the four quarters of the Self. Read the full high-level overview, including its place in the Veda, its commentaries, and its philosophy, on the <a href="../overview.html">Overview page</a>.</div><div class="recnote lang-mr"><b>या उपनिषदाबद्दल.</b> माण्डूक्य हे सर्वांत छोटे मुख्य उपनिषद आहे (12 मंत्र, अथर्ववेद, मुक्तिका यादीत 6 वे), ग्रंथात गुरू–शिष्य संवाद नाही — ते थेट ॐ आणि आत्म्याच्या चार पादांबद्दल बोलते. वेदातील त्याचे स्थान, त्याची भाष्यपरंपरा आणि त्याचे तत्त्वज्ञान यांसह संपूर्ण उच्च-स्तरीय विहंगावलोकन <a href="../overview.html">विहंगावलोकन पानावर</a> वाचा.</div>
+
+<ul class="themes lang-en"><li>Dream objects are unreal: inward location, confined space, short time (verses 1-3)</li><li>Waking objects share the same marks and are likewise unreal (verses 4-7)</li><li>The Self imagines Itself by Its own maya; inner and outer are both imagination (verses 8-16)</li><li>The rope-snake illustration: knowledge ends superimposition (verses 17-19)</li><li>Every school names the Self after its own category — the catalogue of partial truths (verses 20-28)</li><li>The disciple sees what the teacher shows; knowing the non-separate, one expounds without doubt (verses 29-30)</li><li>Dream, magic and sky-city: the universe seen as unreal; no bondage, no liberation in absolute truth (verses 31-34)</li><li>The sage free from passion realises the non-dual; attention fixed on advaita, conduct like an inert thing, abiding in truth (verses 35-38)</li></ul><ul class="themes lang-mr"><li>स्वप्नातील पदार्थ असत्य आहेत: अंतर्गत स्थान, मर्यादित जागा, अल्प वेळ (श्लोक 1-3)</li><li>जागरणातील पदार्थांना तीच लक्षणे लागू होतात आणि तेसुद्धा असत्य आहेत (श्लोक 4-7)</li><li>आत्मा स्वतःच्या मायेने स्वतःचीच कल्पना करतो; आतले व बाहेरचे दोन्ही कल्पनाच आहेत (श्लोक 8-16)</li><li>रज्जु-सर्पाचे उदाहरण: ज्ञान अध्यासाचा अंत करते (श्लोक 17-19)</li><li>प्रत्येक पंथ आत्म्याला स्वतःच्या प्रमेयाचे नाव देतो — आंशिक सत्यांची यादी (श्लोक 20-28)</li><li>गुरू दाखवतात तेच शिष्याला दिसते; अभिन्न तत्त्व जाणून मनुष्य निःसंशयपणे प्रतिपादन करतो (श्लोक 29-30)</li><li>स्वप्न, माया आणि गंधर्वनगर: विश्व असत्य म्हणून पाहिले; परम सत्यात बंधन नाही, मुक्तीही नाही (श्लोक 31-34)</li><li>रागापासून मुक्त ज्ञानी अद्वैताचा साक्षात्कार करतो; अद्वैतावर स्थिर लक्ष, जडाप्रमाणे वर्तन, सत्यात स्थिती (श्लोक 35-38)</li></ul>
+<form class="goto" data-pat="karika-{k}.html" data-max="38"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">kārikā</span><span class="bl-mr lang-mr">कारिका</span> <input name="k" type="number" min="1" max="38" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="karika-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.1</span><span class="bl-mr lang-mr">कारिका 2.1</span></span>
+  <span><span class="deva verse-first">वैतथ्यं सर्वभावानां स्वप्न आहुर्मनीषिणः । अन्तःस्थानात्तु भावानां संवृतत्वेन हेतुना ॥१॥</span></span>
+</a>
+<a class="verse-link" href="karika-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.2</span><span class="bl-mr lang-mr">कारिका 2.2</span></span>
+  <span><span class="deva verse-first">अदीर्घत्वाच्च कालस्य गत्वा देशान्न पश्यति । प्रतिबुद्धश्च वै सर्वस्तस्मिन्देशे न विद्यते ॥२॥</span></span>
+</a>
+<a class="verse-link" href="karika-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.3</span><span class="bl-mr lang-mr">कारिका 2.3</span></span>
+  <span><span class="deva verse-first">अभावश्च रथादीनां श्रूयते न्यायपूर्वकम् । वैतथ्यं तेन वै प्राप्तं स्वप्न आहुः प्रकाशितम् ॥३॥</span></span>
+</a>
+<a class="verse-link" href="karika-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.4</span><span class="bl-mr lang-mr">कारिका 2.4</span></span>
+  <span><span class="deva verse-first">अन्तःस्थानात्तु भेदानां तस्माज्जागरिते स्मृतम् । यथा तत्र तथा स्वप्ने संवृतत्वेन भिद्यते ॥४॥</span></span>
+</a>
+<a class="verse-link" href="karika-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.5</span><span class="bl-mr lang-mr">कारिका 2.5</span></span>
+  <span><span class="deva verse-first">स्वप्नजागरितस्थाने ह्येकमाहुर्मनीषिणः । भेदानां हि समत्वेन प्रसिद्धेनैव हेतुना ॥५॥</span></span>
+</a>
+<a class="verse-link" href="karika-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.6</span><span class="bl-mr lang-mr">कारिका 2.6</span></span>
+  <span><span class="deva verse-first">आदावन्ते च यन्नास्ति वर्तमानेऽपि तत्तथा । वितथैः सदृशाः सन्तोऽवितथा इव लक्षिताः ॥६॥</span></span>
+</a>
+<a class="verse-link" href="karika-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.7</span><span class="bl-mr lang-mr">कारिका 2.7</span></span>
+  <span><span class="deva verse-first">सप्रयोजनता तेषां स्वप्ने विप्रतिपद्यते । तस्मादाद्यन्तवत्त्वेन मिथ्यैव खलु ते स्मृताः ॥७॥</span></span>
+</a>
+<a class="verse-link" href="karika-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.8</span><span class="bl-mr lang-mr">कारिका 2.8</span></span>
+  <span><span class="deva verse-first">अपूर्वं स्थानिधर्मो हि यथा स्वर्गनिवासिनाम् । तान्यं प्रेक्षते गत्वा यथैवेह सुशिक्षितः ॥८॥</span></span>
+</a>
+<a class="verse-link" href="karika-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.9</span><span class="bl-mr lang-mr">कारिका 2.9</span></span>
+  <span><span class="deva verse-first">स्वप्नवृत्तावपि त्वन्तश्चेतसा कल्पितं त्वसत् । बहिश्चेतोगृहीतं सद्दृष्टं वैतथ्यमेतयोः ॥९॥</span></span>
+</a>
+<a class="verse-link" href="karika-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.10</span><span class="bl-mr lang-mr">कारिका 2.10</span></span>
+  <span><span class="deva verse-first">जाग्रद्वृत्तावपि त्वन्तश्चेतसा कल्पितं त्वसत् । बहिश्चेतोगृहीतं सद्युक्तं वैतथ्यमेतयोः ॥१०॥</span></span>
+</a>
+<a class="verse-link" href="karika-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.11</span><span class="bl-mr lang-mr">कारिका 2.11</span></span>
+  <span><span class="deva verse-first">उभयोरपि वैतथ्यं भेदानां स्थानयोर्यदि । क एतान्बुध्यते भेदान् को वै तेषां विकल्पकः ॥११॥</span></span>
+</a>
+<a class="verse-link" href="karika-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.12</span><span class="bl-mr lang-mr">कारिका 2.12</span></span>
+  <span><span class="deva verse-first">कल्पयत्यात्मनाऽऽत्मानमात्मा देवः स्वमायया । स एव बुध्यते भेदानिति वेदान्तनिश्चयः ॥१२॥</span></span>
+</a>
+<a class="verse-link" href="karika-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.13</span><span class="bl-mr lang-mr">कारिका 2.13</span></span>
+  <span><span class="deva verse-first">विकरोत्यपरान्भावानन्तश्चित्ते व्यवस्थितान् । नियतांश्च बहिश्चित्त एवं कल्पयते प्रभुः ॥१३॥</span></span>
+</a>
+<a class="verse-link" href="karika-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.14</span><span class="bl-mr lang-mr">कारिका 2.14</span></span>
+  <span><span class="deva verse-first">चित्तकाला हि येऽन्तस्तु द्वयकालाश्च ये बहिः । कल्पिता एव ते सर्वे विशेषो नान्यहेतुकः ॥१४॥</span></span>
+</a>
+<a class="verse-link" href="karika-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.15</span><span class="bl-mr lang-mr">कारिका 2.15</span></span>
+  <span><span class="deva verse-first">अव्यक्ता एव येऽन्तस्तु स्फुटा एव च ये बहिः । कल्पिता एव ते सर्वे विशेषस्त्विन्द्रियान्तरे ॥१५॥</span></span>
+</a>
+<a class="verse-link" href="karika-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.16</span><span class="bl-mr lang-mr">कारिका 2.16</span></span>
+  <span><span class="deva verse-first">जीवं कल्पयते पूर्वं ततो भावान्पृथग्विधान् । बाह्यानाध्यात्मिकांश्चैव यथाविद्यस्तथास्मृतिः ॥१६॥</span></span>
+</a>
+<a class="verse-link" href="karika-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.17</span><span class="bl-mr lang-mr">कारिका 2.17</span></span>
+  <span><span class="deva verse-first">अनिश्चिता यथा रज्जुरन्धकारे विकल्पिता । सर्पधारादिभिर्भावैस्तद्वदात्मा विकल्पितः ॥१७॥</span></span>
+</a>
+<a class="verse-link" href="karika-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.18</span><span class="bl-mr lang-mr">कारिका 2.18</span></span>
+  <span><span class="deva verse-first">निश्चितायां यथा रज्ज्वां विकल्पो विनिवर्तते । रज्जुरेवेति चाद्वैतं तद्वदात्मविनिश्चयः ॥१८॥</span></span>
+</a>
+<a class="verse-link" href="karika-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.19</span><span class="bl-mr lang-mr">कारिका 2.19</span></span>
+  <span><span class="deva verse-first">प्राणादिभिरनन्तैश्च भावैरेतैर्विकल्पितः । मायैषा तस्य देवस्य यया सम्मोहितः स्वयम् ॥१९॥</span></span>
+</a>
+<a class="verse-link" href="karika-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.20</span><span class="bl-mr lang-mr">कारिका 2.20</span></span>
+  <span><span class="deva verse-first">प्राण इति प्राणविदो भूतानीति च तद्विदः । गुणा इति गुणविदस्तत्त्वानीति च तद्विदः ॥२०॥</span></span>
+</a>
+<a class="verse-link" href="karika-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.21</span><span class="bl-mr lang-mr">कारिका 2.21</span></span>
+  <span><span class="deva verse-first">पादा इति पादविदो विषया इति तद्विदः । लोका इति लोकविदो देवा इति च तद्विदः ॥२१॥</span></span>
+</a>
+<a class="verse-link" href="karika-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.22</span><span class="bl-mr lang-mr">कारिका 2.22</span></span>
+  <span><span class="deva verse-first">वेदा इति वेदविदो यज्ञा इति च तद्विदः । भोक्तेति च भोक्तृविदो भोज्यमिति च तद्विदः ॥२२॥</span></span>
+</a>
+<a class="verse-link" href="karika-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.23</span><span class="bl-mr lang-mr">कारिका 2.23</span></span>
+  <span><span class="deva verse-first">सूक्ष्म इति सूक्ष्मविदः स्थूल इति च तद्विदः । मूर्त इति मूर्तविदोऽमूर्त इति च तद्विदः ॥२३॥</span></span>
+</a>
+<a class="verse-link" href="karika-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.24</span><span class="bl-mr lang-mr">कारिका 2.24</span></span>
+  <span><span class="deva verse-first">काल इति कालविदो दिश इति च तद्विदः । वादा इति वादविदो भुवनानीति तद्विदः ॥२४॥</span></span>
+</a>
+<a class="verse-link" href="karika-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.25</span><span class="bl-mr lang-mr">कारिका 2.25</span></span>
+  <span><span class="deva verse-first">मन इति मनोविदो बुद्धिरिति च तद्विदः । चित्तमिति चित्तविदो धर्माधर्मौ च तद्विदः ॥२५॥</span></span>
+</a>
+<a class="verse-link" href="karika-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.26</span><span class="bl-mr lang-mr">कारिका 2.26</span></span>
+  <span><span class="deva verse-first">पञ्चविंशक इत्येके षड्विंश चापरे । एकत्रिंशक इत्याहुरनन्त इति चापरे ॥२६॥</span></span>
+</a>
+<a class="verse-link" href="karika-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.27</span><span class="bl-mr lang-mr">कारिका 2.27</span></span>
+  <span><span class="deva verse-first">लोकाँल्लोकविदः प्राहुराश्रमा इति तद्विदः । स्त्रीपुंनपुंसकं लैङ्गाः परापरमथापरे ॥२७॥</span></span>
+</a>
+<a class="verse-link" href="karika-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.28</span><span class="bl-mr lang-mr">कारिका 2.28</span></span>
+  <span><span class="deva verse-first">सृष्टिरिति सृष्टिविदो लय इति च तद्विदः । स्थितिरिति स्थितिविदः सर्वे चेह तु सर्वदा ॥२८॥</span></span>
+</a>
+<a class="verse-link" href="karika-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.29</span><span class="bl-mr lang-mr">कारिका 2.29</span></span>
+  <span><span class="deva verse-first">यं भावं दर्शयेद्यस्य तं भावं स तु पश्यति । तं चावति स भूत्वाऽसौ तद्ग्रहः समुपैति तम् ॥२९॥</span></span>
+</a>
+<a class="verse-link" href="karika-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.30</span><span class="bl-mr lang-mr">कारिका 2.30</span></span>
+  <span><span class="deva verse-first">एतैरेषोऽपृथग्भावैः पृथगेवेति लक्षितः । एवं यो वेद तत्त्वेन कल्पयेत्सोऽविशङ्कितः ॥३०॥</span></span>
+</a>
+<a class="verse-link" href="karika-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.31</span><span class="bl-mr lang-mr">कारिका 2.31</span></span>
+  <span><span class="deva verse-first">स्वप्नमाये यथा दृष्टे गन्धर्वनगरं यथा । तथा विश्वमिदं दृष्टं वेदान्तेषु विचक्षणैः ॥३१॥</span></span>
+</a>
+<a class="verse-link" href="karika-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.32</span><span class="bl-mr lang-mr">कारिका 2.32</span></span>
+  <span><span class="deva verse-first">न निरोधो न चोत्पत्तिर्न बद्धो न च साधकः । न मुमुक्षुर्न वै मुक्त इत्येषा परमार्थता ॥३२॥</span></span>
+</a>
+<a class="verse-link" href="karika-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.33</span><span class="bl-mr lang-mr">कारिका 2.33</span></span>
+  <span><span class="deva verse-first">भावैरसद्भिरेवायमद्वयेन च कल्पितः । भावा अप्यद्वयेनैव तस्मादद्वयता शिवा ॥३३॥</span></span>
+</a>
+<a class="verse-link" href="karika-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.34</span><span class="bl-mr lang-mr">कारिका 2.34</span></span>
+  <span><span class="deva verse-first">नाऽऽत्मभावेन नानेदं न स्वेनापि कथञ्चन । न पृथङ्नापृथक्किञ्चिदिति तत्त्वविदो विदुः ॥३४॥</span></span>
+</a>
+<a class="verse-link" href="karika-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.35</span><span class="bl-mr lang-mr">कारिका 2.35</span></span>
+  <span><span class="deva verse-first">वीतरागभयक्रोधैर्मुनिभिर्वेदपारगैः । निर्विकल्पो ह्ययं दृष्टः प्रपञ्चोपशमोऽद्वयः ॥३५॥</span></span>
+</a>
+<a class="verse-link" href="karika-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.36</span><span class="bl-mr lang-mr">कारिका 2.36</span></span>
+  <span><span class="deva verse-first">तस्मादेवं विदित्वैनमद्वैते योजयेत्स्मृतिम् । अद्वैतं समनुप्राप्य जडवल्लोकमाचरेत् ॥३६॥</span></span>
+</a>
+<a class="verse-link" href="karika-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.37</span><span class="bl-mr lang-mr">कारिका 2.37</span></span>
+  <span><span class="deva verse-first">निस्तुतिर्निर्नमस्कारो निःस्वधाकार एव च । चलाचलनिकेतश्च यतिर्यादृच्छिको भवेत् ॥३७॥</span></span>
+</a>
+<a class="verse-link" href="karika-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 2.38</span><span class="bl-mr lang-mr">कारिका 2.38</span></span>
+  <span><span class="deva verse-first">तत्त्वमाध्यात्मिकं दृष्ट्वा तत्त्वं दृष्ट्वा तु बाह्यतः । तत्त्वीभूतस्तदारामस्तत्त्वादप्रच्युतो भवेत् ॥३८॥</span></span>
+</a>
+<div class="pagenav"><a href="../agama-prakarana/index.html"><div class="lbl">&larr; Previous section</div><div>Agama Prakarana</div></a><a class="next" href="../advaita-prakarana/index.html"><div class="lbl">Next section &rarr;</div><div>Advaita Prakarana — The Chapter on Non-Duality</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

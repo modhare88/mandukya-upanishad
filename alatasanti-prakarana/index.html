@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alātaśānti Prakaraṇa — Māṇḍūkya Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>ॐ</span> Māṇḍūkya Upaniṣad Study</a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Mandukya</span><span class="bl-mr lang-mr">माण्डूक्य</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Alātaśānti Prakaraṇa</span><span class="bl-mr lang-mr">अलातशान्ति प्रकरण</span></span>
+</div>
+<h1><span class="bl-en lang-en">Alātaśānti Prakaraṇa</span><span class="bl-mr lang-mr">अलातशान्ति प्रकरण</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">अलातशान्तिप्रकरणम्</div>
+<p class="meta">The Quenching of the Firebrand — Non-Origination and Asparśa-Yoga &middot; 100 units</p>
+<div class="lang-en"><div class="trans-label">English</div><p>The fourth and longest prakaraṇa of Gaudapada&#x27;s Kārikā is an independent Advaita exposition, not a commentary on a single mantra. Through a relentless dialectic against every theory of origination, the dream and magic analogies, and the master image of the whirling firebrand (alāta) whose circle never existed, it establishes ajāti — non-origination — and asparśa-yoga, the yoga of no contact, in which liberation is the rediscovery of one&#x27;s own nature as unborn, luminous, non-dual Ātman/Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गौडपादांच्या कारिकेचे चौथे व सर्वांत मोठे प्रकरण हे अद्वैताचे स्वतंत्र प्रतिपादन आहे, एखाद्या एका मंत्राचे भाष्य नाही. उत्पत्तीच्या प्रत्येक सिद्धान्ताविरुद्ध अथक तर्कविवाद, स्वप्न व माया यांची उदाहरणे, आणि ज्याचे वर्तुळ कधीच अस्तित्वात नव्हते अशा फिरत्या अलाताची प्रधान प्रतिमा — याद्वारे ते अजाती — अनुत्पत्ती — आणि अस्पर्शयोग, असंपर्काचा योग, स्थापित करते, ज्यात मुक्ती म्हणजे अजन्मा, प्रकाशमान, अद्वैत आत्मा/ब्रह्म म्हणून स्वतःच्या स्वरूपाचा पुनर्शोध आहे.</p></div>
+<div class="recnote lang-en"><b>About this Upaniṣad.</b> Māṇḍūkya is the shortest principal Upaniṣad (12 mantras, Atharvaveda, no. 6 in the Muktikā canon), with no teacher–student dialogue inside the text itself — it speaks directly about Om and the four quarters of the Self. Read the full high-level overview, including its place in the Veda, its commentaries, and its philosophy, on the <a href="../overview.html">Overview page</a>.</div><div class="recnote lang-mr"><b>या उपनिषदाबद्दल.</b> माण्डूक्य हे सर्वांत छोटे मुख्य उपनिषद आहे (12 मंत्र, अथर्ववेद, मुक्तिका यादीत 6 वे), ग्रंथात गुरू–शिष्य संवाद नाही — ते थेट ॐ आणि आत्म्याच्या चार पादांबद्दल बोलते. वेदातील त्याचे स्थान, त्याची भाष्यपरंपरा आणि त्याचे तत्त्वज्ञान यांसह संपूर्ण उच्च-स्तरीय विहंगावलोकन <a href="../overview.html">विहंगावलोकन पानावर</a> वाचा.</div>
+<div class="recnote lang-en"><b>Note.</b> Plain note on this section. The Alatasanti Prakarana text here was reconstructed from published translations and widely quoted verses, not checked line by line against a single printed Devanagari edition (verbatim checks exist only for verses 57 and 94-100). About half of its word glosses (618 of 1,233) are generic fallback glosses, and its commentaries are faithful paraphrase summaries grouped by argument, not verbatim per-karika citations. Please spot-check against the Gambhirananda or Nikhilananda printed edition before relying on a single Alatasanti reading. The other four sections do not carry this caveat.</div><div class="recnote lang-mr"><b>नोंद.</b> या विभागाबद्दल साधी नोंद. येथील अलातशान्ति प्रकरणाचा मजकूर प्रकाशित भाषांतरांवरून आणि सर्वत्र उद्धृत होणाऱ्या श्लोकांवरून पुनर्रचित केला आहे, एकाच छापील देवनागरी आवृत्तीशी ओळीगणिक पडताळलेला नाही (शब्दशः पडताळणी केवळ श्लोक 57 आणि 94–100 साठीच आहे). त्यातील निम्म्या शब्दांचे अर्थ (1,233 पैकी 618) सामान्य पर्यायी अर्थ आहेत, आणि त्यातील टीका म्हणजे युक्तिवादानुसार गट केलेले विश्वासू सारांश आहेत, प्रत्येक कारिकेचे शब्दशः उद्धरण नव्हे. अलातशान्तीतील एकाच वाचनावर विसंबून राहण्यापूर्वी गंभीरानंद किंवा निखिलानंद यांच्या छापील आवृत्तीशी तपासून पाहा. इतर चार विभागांना ही अट लागू नाही.</div>
+<ul class="themes lang-en"><li>Ajāti (non-origination) and the refutation of causation theories (verses 1–23)</li><li>Consciousness, its objects and the dream analogy (verses 24–46)</li><li>The firebrand analogy and the stilling of consciousness (verses 47–56)</li><li>Saṃvṛti, māyā and the ineffable (verses 57–60)</li><li>Mind, dream and waking creatures, and the triple jīva analogy (verses 61–70)</li><li>Causelessness, detachment and the unmoving mind (verses 71–80)</li><li>The three knowledges, the fourfold map and omniscience (verses 81–90)</li><li>Spacelike, beginninglessly enlightened dharmas and the closing salutation (verses 91–100)</li></ul><ul class="themes lang-mr"><li>अजाती (अनुत्पत्ती) आणि कारणताविषयक सिद्धान्तांचे खंडन (श्लोक 1–23)</li><li>चैतन्य, त्याचे विषय आणि स्वप्नाचे उदाहरण (श्लोक 24–46)</li><li>अलाताचे उदाहरण आणि चैतन्याचे शमन (श्लोक 47–56)</li><li>संवृती, माया आणि अनिर्वचनीय (श्लोक 57–60)</li><li>मन, स्वप्न व जागरणातील प्राणी, आणि जीवाचे त्रिविध उदाहरण (श्लोक 61–70)</li><li>कारणहीनता, अनासक्ती आणि निश्चल मन (श्लोक 71–80)</li><li>तीन ज्ञाने, चतुर्विध नकाशा आणि सर्वज्ञता (श्लोक 81–90)</li><li>आकाशतुल्य, अनादीपासूनच बुद्ध असलेले धर्म आणि समारोपाचे वंदन (श्लोक 91–100)</li></ul>
+<form class="goto" data-pat="karika-{k}.html" data-max="100"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">kārikā</span><span class="bl-mr lang-mr">कारिका</span> <input name="k" type="number" min="1" max="100" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Verses</span><span class="bl-mr lang-mr">श्लोक</span></h2>
+
+<a class="verse-link" href="karika-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.1</span><span class="bl-mr lang-mr">कारिका 4.1</span></span>
+  <span><span class="deva verse-first">ज्ञानेनाकाशकल्पेन धर्मान् यो गगनोपमान् ।</span></span>
+</a>
+<a class="verse-link" href="karika-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.2</span><span class="bl-mr lang-mr">कारिका 4.2</span></span>
+  <span><span class="deva verse-first">अस्पर्शयोगो वै नाम सर्वसत्त्वसुखो हितः ।</span></span>
+</a>
+<a class="verse-link" href="karika-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.3</span><span class="bl-mr lang-mr">कारिका 4.3</span></span>
+  <span><span class="deva verse-first">भूतस्य जातिमिच्छन्ति वादिनः केचिदेव हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.4</span><span class="bl-mr lang-mr">कारिका 4.4</span></span>
+  <span><span class="deva verse-first">भूतं न जायते किञ्चिदभूतं नैव जायते ।</span></span>
+</a>
+<a class="verse-link" href="karika-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.5</span><span class="bl-mr lang-mr">कारिका 4.5</span></span>
+  <span><span class="deva verse-first">ख्याप्यमानामजातिं तैरनुमोदामहे वयम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.6</span><span class="bl-mr lang-mr">कारिका 4.6</span></span>
+  <span><span class="deva verse-first">अजातस्यैव धर्मस्य जातिमिच्छन्ति वादिनः ।</span></span>
+</a>
+<a class="verse-link" href="karika-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.7</span><span class="bl-mr lang-mr">कारिका 4.7</span></span>
+  <span><span class="deva verse-first">न भवत्यमृतं मर्त्यं न मर्त्यं अमृतं तथा ।</span></span>
+</a>
+<a class="verse-link" href="karika-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.8</span><span class="bl-mr lang-mr">कारिका 4.8</span></span>
+  <span><span class="deva verse-first">स्वभावेनामृतो यस्य धर्मो गच्छति मर्त्यताम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.9</span><span class="bl-mr lang-mr">कारिका 4.9</span></span>
+  <span><span class="deva verse-first">सम्यक् प्राप्तं सह आत्मना सहजं अकृतं च यत् ।</span></span>
+</a>
+<a class="verse-link" href="karika-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.10</span><span class="bl-mr lang-mr">कारिका 4.10</span></span>
+  <span><span class="deva verse-first">सर्वे धर्मा जरामरणवर्जिताः स्वभावतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.11</span><span class="bl-mr lang-mr">कारिका 4.11</span></span>
+  <span><span class="deva verse-first">कारणं कार्यमिति यदि कारणं जायते तदा ।</span></span>
+</a>
+<a class="verse-link" href="karika-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.12</span><span class="bl-mr lang-mr">कारिका 4.12</span></span>
+  <span><span class="deva verse-first">कारणातभिन्नम् इति कार्यमजातम् एव तत् ।</span></span>
+</a>
+<a class="verse-link" href="karika-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.13</span><span class="bl-mr lang-mr">कारिका 4.13</span></span>
+  <span><span class="deva verse-first">दृष्टान्तः न अस्ति अजातस्य कारणस्य हि कार्यतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.14</span><span class="bl-mr lang-mr">कारिका 4.14</span></span>
+  <span><span class="deva verse-first">कार्यं कारणमिति च कारणं कार्यमिति च ।</span></span>
+</a>
+<a class="verse-link" href="karika-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.15</span><span class="bl-mr lang-mr">कारिका 4.15</span></span>
+  <span><span class="deva verse-first">पितः पुत्रम् जनयति इति पुत्रः पितरम् यदि ।</span></span>
+</a>
+<a class="verse-link" href="karika-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.16</span><span class="bl-mr lang-mr">कारिका 4.16</span></span>
+  <span><span class="deva verse-first">कार्यकारणयोः क्रमाः नियताः यदि विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.17</span><span class="bl-mr lang-mr">कारिका 4.17</span></span>
+  <span><span class="deva verse-first">कार्यात् जायते चेत् कारणं सिद्धिः न विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.18</span><span class="bl-mr lang-mr">कारिका 4.18</span></span>
+  <span><span class="deva verse-first">कार्यापेक्षम् च कारणं कारणापेक्षम् च कार्यकम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.19</span><span class="bl-mr lang-mr">कारिका 4.19</span></span>
+  <span><span class="deva verse-first">अशक्तिः च अयमेव हि क्रमस्य अनिर्णयः तथा ।</span></span>
+</a>
+<a class="verse-link" href="karika-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.20</span><span class="bl-mr lang-mr">कारिका 4.20</span></span>
+  <span><span class="deva verse-first">बीजस्य अङ्कुरः दृष्टः इति साध्यम् न सिध्यति ।</span></span>
+</a>
+<a class="verse-link" href="karika-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.21</span><span class="bl-mr lang-mr">कारिका 4.21</span></span>
+  <span><span class="deva verse-first">अज्ञानमेव क्रमस्य हि अजातिम् ख्यापयति वै ।</span></span>
+</a>
+<a class="verse-link" href="karika-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.22</span><span class="bl-mr lang-mr">कारिका 4.22</span></span>
+  <span><span class="deva verse-first">न स्वतः न परतः च न उभयतः च जायते ।</span></span>
+</a>
+<a class="verse-link" href="karika-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.23</span><span class="bl-mr lang-mr">कारिका 4.23</span></span>
+  <span><span class="deva verse-first">कार्यस्य अजातस्य हि कारणं जायते न वै ।</span></span>
+</a>
+<a class="verse-link" href="karika-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.24</span><span class="bl-mr lang-mr">कारिका 4.24</span></span>
+  <span><span class="deva verse-first">विज्ञानम् विषयं विना न भवति इति निश्चयः ।</span></span>
+</a>
+<a class="verse-link" href="karika-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.25</span><span class="bl-mr lang-mr">कारिका 4.25</span></span>
+  <span><span class="deva verse-first">युक्त्या विषयः हेतुः स्यात् विज्ञानस्य इति उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.26</span><span class="bl-mr lang-mr">कारिका 4.26</span></span>
+  <span><span class="deva verse-first">विज्ञानस्य न संस्पर्शः विषयैः आभासैः अपि ।</span></span>
+</a>
+<a class="verse-link" href="karika-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.27</span><span class="bl-mr lang-mr">कारिका 4.27</span></span>
+  <span><span class="deva verse-first">त्रिकालमपि विज्ञानं विषयैः न संस्पृशति ।</span></span>
+</a>
+<a class="verse-link" href="karika-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.28</span><span class="bl-mr lang-mr">कारिका 4.28</span></span>
+  <span><span class="deva verse-first">विज्ञानं न च जायते विषयाः न च जायन्ते ।</span></span>
+</a>
+<a class="verse-link" href="karika-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.29</span><span class="bl-mr lang-mr">कारिका 4.29</span></span>
+  <span><span class="deva verse-first">अजातं जायते इति यत् ततजातम् एव हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-30.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.30</span><span class="bl-mr lang-mr">कारिका 4.30</span></span>
+  <span><span class="deva verse-first">अनादि चेत् जगत् तदा अन्तः न भविष्यति ।</span></span>
+</a>
+<a class="verse-link" href="karika-31.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.31</span><span class="bl-mr lang-mr">कारिका 4.31</span></span>
+  <span><span class="deva verse-first">आदिः अन्तः च यत् न अस्ति तस्य मध्ये अपि न हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-32.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.32</span><span class="bl-mr lang-mr">कारिका 4.32</span></span>
+  <span><span class="deva verse-first">स्वप्ने उपयोगः बाध्यते इति भावानामसत्यता ।</span></span>
+</a>
+<a class="verse-link" href="karika-33.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.33</span><span class="bl-mr lang-mr">कारिका 4.33</span></span>
+  <span><span class="deva verse-first">स्वप्ने दृश्याः हि भावाः ये अन्तः देहे हि दृश्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-34.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.34</span><span class="bl-mr lang-mr">कारिका 4.34</span></span>
+  <span><span class="deva verse-first">गमनम् न हि युज्यते स्वप्ने देशान्तरं प्रति ।</span></span>
+</a>
+<a class="verse-link" href="karika-35.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.35</span><span class="bl-mr lang-mr">कारिका 4.35</span></span>
+  <span><span class="deva verse-first">स्वप्ने मित्रम् वदति चेत् प्रबोधे न अनुवदति ।</span></span>
+</a>
+<a class="verse-link" href="karika-36.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.36</span><span class="bl-mr lang-mr">कारिका 4.36</span></span>
+  <span><span class="deva verse-first">स्वप्नः देहः मिथ्या हि अन्यः देहः दृश्यते पृथक् ।</span></span>
+</a>
+<a class="verse-link" href="karika-37.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.37</span><span class="bl-mr lang-mr">कारिका 4.37</span></span>
+  <span><span class="deva verse-first">स्वप्नः जाग्रत् सममिति स्वप्नहेतुः इति मतम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-38.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.38</span><span class="bl-mr lang-mr">कारिका 4.38</span></span>
+  <span><span class="deva verse-first">अजातिः एव सर्वं हि जातिः न सिध्यति क्वचित् ।</span></span>
+</a>
+<a class="verse-link" href="karika-39.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.39</span><span class="bl-mr lang-mr">कारिका 4.39</span></span>
+  <span><span class="deva verse-first">जाग्रति दृष्टमसत् यत् भावेन पीडितः नरः ।</span></span>
+</a>
+<a class="verse-link" href="karika-40.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.40</span><span class="bl-mr lang-mr">कारिका 4.40</span></span>
+  <span><span class="deva verse-first">असतः असत् हेतुः न सतसतः च न हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-41.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.41</span><span class="bl-mr lang-mr">कारिका 4.41</span></span>
+  <span><span class="deva verse-first">जाग्रति अविवेकेन यथा वस्तूनि गृह्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-42.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.42</span><span class="bl-mr lang-mr">कारिका 4.42</span></span>
+  <span><span class="deva verse-first">भीताः अजातिः इति ये वस्तुनिष्ठाः च ये जनाः ।</span></span>
+</a>
+<a class="verse-link" href="karika-43.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.43</span><span class="bl-mr lang-mr">कारिका 4.43</span></span>
+  <span><span class="deva verse-first">भीताः च पथभ्रष्टाः ये अनुभवाश्रिताः जनाः ।</span></span>
+</a>
+<a class="verse-link" href="karika-44.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.44</span><span class="bl-mr lang-mr">कारिका 4.44</span></span>
+  <span><span class="deva verse-first">मायाविना हस्तिनिव उपलब्धि व्यवहारतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-45.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.45</span><span class="bl-mr lang-mr">कारिका 4.45</span></span>
+  <span><span class="deva verse-first">अजमचलम् अमूर्तम् शान्तमद्वैतम् एव यत् ।</span></span>
+</a>
+<a class="verse-link" href="karika-46.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.46</span><span class="bl-mr lang-mr">कारिका 4.46</span></span>
+  <span><span class="deva verse-first">विज्ञानम् न हि जायते धर्माः अजाः इति स्मृताः ।</span></span>
+</a>
+<a class="verse-link" href="karika-47.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.47</span><span class="bl-mr lang-mr">कारिका 4.47</span></span>
+  <span><span class="deva verse-first">अलातम् चलितम् यथा वक्रमृजु आदि दृश्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-48.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.48</span><span class="bl-mr lang-mr">कारिका 4.48</span></span>
+  <span><span class="deva verse-first">अलातमचलम् यथा निराकारम् निर्विकारम् च ।</span></span>
+</a>
+<a class="verse-link" href="karika-49.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.49</span><span class="bl-mr lang-mr">कारिका 4.49</span></span>
+  <span><span class="deva verse-first">अलाते चलिते भासाः न आयान्ति अन्यतः क्वचित् ।</span></span>
+</a>
+<a class="verse-link" href="karika-50.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.50</span><span class="bl-mr lang-mr">कारिका 4.50</span></span>
+  <span><span class="deva verse-first">अलातात् न हि निष्क्रामन्ति अमूर्तत्वात् हि ते भासाः ।</span></span>
+</a>
+<a class="verse-link" href="karika-51.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.51</span><span class="bl-mr lang-mr">कारिका 4.51</span></span>
+  <span><span class="deva verse-first">विज्ञाने स्पन्दमाने हि भासाः न आयान्ति अन्यतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-52.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.52</span><span class="bl-mr lang-mr">कारिका 4.52</span></span>
+  <span><span class="deva verse-first">विज्ञानात् न निष्क्रामन्ति अमूर्तत्वात् हि ते भासाः ।</span></span>
+</a>
+<a class="verse-link" href="karika-53.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.53</span><span class="bl-mr lang-mr">कारिका 4.53</span></span>
+  <span><span class="deva verse-first">द्रव्यम् द्रव्यस्य हेतुः स्यातन्यस्य अन्यम् च हेतुः स्यात् ।</span></span>
+</a>
+<a class="verse-link" href="karika-54.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.54</span><span class="bl-mr lang-mr">कारिका 4.54</span></span>
+  <span><span class="deva verse-first">बाह्याः भावाः न विज्ञानात् जायन्ते न च विज्ञानम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-55.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.55</span><span class="bl-mr lang-mr">कारिका 4.55</span></span>
+  <span><span class="deva verse-first">यावत् हेतुफलं चिन्त्यते तावत् हेतुफलं भवेत् ।</span></span>
+</a>
+<a class="verse-link" href="karika-56.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.56</span><span class="bl-mr lang-mr">कारिका 4.56</span></span>
+  <span><span class="deva verse-first">यावत् हेतुफलासक्तिः तावत् संसारः विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-57.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.57</span><span class="bl-mr lang-mr">कारिका 4.57</span></span>
+  <span><span class="deva verse-first">संवृत्या जायते सर्वं शाश्वतं नास्ति तेन वै ।</span></span>
+</a>
+<a class="verse-link" href="karika-58.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.58</span><span class="bl-mr lang-mr">कारिका 4.58</span></span>
+  <span><span class="deva verse-first">धर्माः जाताः न जायन्ते मायाजन्म हि तेषाम् वै ।</span></span>
+</a>
+<a class="verse-link" href="karika-59.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.59</span><span class="bl-mr lang-mr">कारिका 4.59</span></span>
+  <span><span class="deva verse-first">मायाबीजं मायाअङ्कुरमिव न शाश्वतं न च उच्छेदि ।</span></span>
+</a>
+<a class="verse-link" href="karika-60.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.60</span><span class="bl-mr lang-mr">कारिका 4.60</span></span>
+  <span><span class="deva verse-first">शाश्वतमशाश्वतम् इति शब्दौ अजातेषु न युज्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-61.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.61</span><span class="bl-mr lang-mr">कारिका 4.61</span></span>
+  <span><span class="deva verse-first">स्वप्ने मनः द्वैतमिव चलति द्विविधमिव ।</span></span>
+</a>
+<a class="verse-link" href="karika-62.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.62</span><span class="bl-mr lang-mr">कारिका 4.62</span></span>
+  <span><span class="deva verse-first">अद्वैतम् मनः स्वप्ने द्वैतमिव हि दृश्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-63.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.63</span><span class="bl-mr lang-mr">कारिका 4.63</span></span>
+  <span><span class="deva verse-first">स्वप्ने जन्तवः दृश्यन्ते दशसु दिक्षु चरन्तः हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-64.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.64</span><span class="bl-mr lang-mr">कारिका 4.64</span></span>
+  <span><span class="deva verse-first">स्वप्नस्य चित्तमपि हि दृश्यमेव इति उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-65.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.65</span><span class="bl-mr lang-mr">कारिका 4.65</span></span>
+  <span><span class="deva verse-first">जाग्रति जन्तवः दृश्यन्ते दशसु दिक्षु चरन्तः हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-66.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.66</span><span class="bl-mr lang-mr">कारिका 4.66</span></span>
+  <span><span class="deva verse-first">जाग्रतः चित्तमपि हि दृश्यमेव इति उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-67.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.67</span><span class="bl-mr lang-mr">कारिका 4.67</span></span>
+  <span><span class="deva verse-first">उभयमन्योन्यस्य विषयः इति हि उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-68.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.68</span><span class="bl-mr lang-mr">कारिका 4.68</span></span>
+  <span><span class="deva verse-first">स्वप्नजीवः जायते म्रियते च यथा हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-69.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.69</span><span class="bl-mr lang-mr">कारिका 4.69</span></span>
+  <span><span class="deva verse-first">मायाजीवः जायते म्रियते च यथा हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-70.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.70</span><span class="bl-mr lang-mr">कारिका 4.70</span></span>
+  <span><span class="deva verse-first">निर्माणजीवः जायते म्रियते च यथा हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-71.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.71</span><span class="bl-mr lang-mr">कारिका 4.71</span></span>
+  <span><span class="deva verse-first">न कश्चित् जीवः जायते हेतुः तस्य न विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-72.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.72</span><span class="bl-mr lang-mr">कारिका 4.72</span></span>
+  <span><span class="deva verse-first">द्वैतम् चित्तस्य स्पन्दनमिति हि उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-73.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.73</span><span class="bl-mr lang-mr">कारिका 4.73</span></span>
+  <span><span class="deva verse-first">अनुभवमात्रेण यतस्ति इति उच्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-74.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.74</span><span class="bl-mr lang-mr">कारिका 4.74</span></span>
+  <span><span class="deva verse-first">संवृत्या अजातः इति आत्मा उच्यते हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-75.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.75</span><span class="bl-mr lang-mr">कारिका 4.75</span></span>
+  <span><span class="deva verse-first">द्वैतम् न अस्ति हि सत्यम् तृष्णा असतः हि विद्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-76.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.76</span><span class="bl-mr lang-mr">कारिका 4.76</span></span>
+  <span><span class="deva verse-first">उत्तमम् मध्यमम् च अधमम् कारणम् यदा ।</span></span>
+</a>
+<a class="verse-link" href="karika-77.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.77</span><span class="bl-mr lang-mr">कारिका 4.77</span></span>
+  <span><span class="deva verse-first">निर्हेतुकस्य चित्तस्य अजातिः नित्या च केवला ।</span></span>
+</a>
+<a class="verse-link" href="karika-78.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.78</span><span class="bl-mr lang-mr">कारिका 4.78</span></span>
+  <span><span class="deva verse-first">हेतुः न इति विदित्वा हि हेतुमेकं न गृह्णाति ।</span></span>
+</a>
+<a class="verse-link" href="karika-79.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.79</span><span class="bl-mr lang-mr">कारिका 4.79</span></span>
+  <span><span class="deva verse-first">असति आसक्तम् चित्तमसता संयुज्यते हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-80.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.80</span><span class="bl-mr lang-mr">कारिका 4.80</span></span>
+  <span><span class="deva verse-first">असङ्गम् निर्विकल्पं च चित्तम् निश्चलम् भवति ।</span></span>
+</a>
+<a class="verse-link" href="karika-81.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.81</span><span class="bl-mr lang-mr">कारिका 4.81</span></span>
+  <span><span class="deva verse-first">अजमनिद्रम् अस्वप्नम् स्वयंज्योतिः हि धर्मः ।</span></span>
+</a>
+<a class="verse-link" href="karika-82.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.82</span><span class="bl-mr lang-mr">कारिका 4.82</span></span>
+  <span><span class="deva verse-first">धर्मं गृह्णाति यः कश्चित् तेन आच्छादितः प्रभुः ।</span></span>
+</a>
+<a class="verse-link" href="karika-83.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.83</span><span class="bl-mr lang-mr">कारिका 4.83</span></span>
+  <span><span class="deva verse-first">अविपश्चितः वदन्ति हि अस्ति नास्ति उभयम् च न ।</span></span>
+</a>
+<a class="verse-link" href="karika-84.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.84</span><span class="bl-mr lang-mr">कारिका 4.84</span></span>
+  <span><span class="deva verse-first">चतुष्कोट्या हि संश्लिष्टः प्रभुः आच्छादितः सदा ।</span></span>
+</a>
+<a class="verse-link" href="karika-85.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.85</span><span class="bl-mr lang-mr">कारिका 4.85</span></span>
+  <span><span class="deva verse-first">ब्राह्मत्वे किम् प्रयत्नः हि सर्वज्ञत्वे च अद्वये ।</span></span>
+</a>
+<a class="verse-link" href="karika-86.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.86</span><span class="bl-mr lang-mr">कारिका 4.86</span></span>
+  <span><span class="deva verse-first">ब्राह्मण्यमिदम् एव हि स्वाभाविकम् शमः दमः ।</span></span>
+</a>
+<a class="verse-link" href="karika-87.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.87</span><span class="bl-mr lang-mr">कारिका 4.87</span></span>
+  <span><span class="deva verse-first">द्वैतम् स्थूलमिति हि स्मृतम् व्यवहारस्य गोचरम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-88.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.88</span><span class="bl-mr lang-mr">कारिका 4.88</span></span>
+  <span><span class="deva verse-first">स्मृतम् हि परमम् स्थानम् वस्तुशून्यमनुभवशून्यम् ।</span></span>
+</a>
+<a class="verse-link" href="karika-89.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.89</span><span class="bl-mr lang-mr">कारिका 4.89</span></span>
+  <span><span class="deva verse-first">त्रिविधम् ज्ञानम् प्राप्य हि क्रमेण एव यथाविधि ।</span></span>
+</a>
+<a class="verse-link" href="karika-90.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.90</span><span class="bl-mr lang-mr">कारिका 4.90</span></span>
+  <span><span class="deva verse-first">आदौ ज्ञेयम् हि हेयं च ज्ञेयं उपादेयमेव च ।</span></span>
+</a>
+<a class="verse-link" href="karika-91.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.91</span><span class="bl-mr lang-mr">कारिका 4.91</span></span>
+  <span><span class="deva verse-first">सर्वे धर्माः आकाशसमाः नित्याः हि स्वभावतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-92.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.92</span><span class="bl-mr lang-mr">कारिका 4.92</span></span>
+  <span><span class="deva verse-first">आदिबुद्धाः हि सर्वे धर्माः नियताः हि स्वभावतः ।</span></span>
+</a>
+<a class="verse-link" href="karika-93.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.93</span><span class="bl-mr lang-mr">कारिका 4.93</span></span>
+  <span><span class="deva verse-first">आदौ शान्ताः हि सर्वे धर्माः अजाः असङ्गाः समाः हि ।</span></span>
+</a>
+<a class="verse-link" href="karika-94.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.94</span><span class="bl-mr lang-mr">कारिका 4.94</span></span>
+  <span><span class="deva verse-first">वैशारद्यं तु वै नास्ति भेदे विचरतां सदा ।</span></span>
+</a>
+<a class="verse-link" href="karika-95.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.95</span><span class="bl-mr lang-mr">कारिका 4.95</span></span>
+  <span><span class="deva verse-first">अजे साम्ये तु ये केचित् भविष्यन्ति सुनिश्चिताः ।</span></span>
+</a>
+<a class="verse-link" href="karika-96.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.96</span><span class="bl-mr lang-mr">कारिका 4.96</span></span>
+  <span><span class="deva verse-first">अजेषु अजमसंक्रान्तम् धर्मेषु ज्ञानमिष्यते ।</span></span>
+</a>
+<a class="verse-link" href="karika-97.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.97</span><span class="bl-mr lang-mr">कारिका 4.97</span></span>
+  <span><span class="deva verse-first">अणुमात्रे अपि वैधर्म्ये जायमाने अविपश्चितः ।</span></span>
+</a>
+<a class="verse-link" href="karika-98.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.98</span><span class="bl-mr lang-mr">कारिका 4.98</span></span>
+  <span><span class="deva verse-first">अलब्धावरणाः सर्वे धर्माः प्रकृतिनिर्मलाः ।</span></span>
+</a>
+<a class="verse-link" href="karika-99.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.99</span><span class="bl-mr lang-mr">कारिका 4.99</span></span>
+  <span><span class="deva verse-first">क्रमते न हि बुद्धस्य ज्ञानम् धर्मेषु तापि न ।</span></span>
+</a>
+<a class="verse-link" href="karika-100.html">
+  <span class="verse-num"><span class="bl-en lang-en">Karika 4.100</span><span class="bl-mr lang-mr">कारिका 4.100</span></span>
+  <span><span class="deva verse-first">दुर्दर्शमतिगम्भीरम् अजम् साम्यम् विशारदम् ।</span></span>
+</a>
+<div class="pagenav"><a href="../advaita-prakarana/index.html"><div class="lbl">&larr; Previous section</div><div>Advaita Prakarana — The Chapter on Non-Duality</div></a><a class="next" href="../index.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Mandukya library</div></a></div>
+
+<div class="jayjay end deva">॥ ॐ भद्रं कर्णेभिः शृणुयाम देवाः ॥</div>
+<div class="footer"><span class="bl-en lang-en">Māṇḍūkya Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">माण्डूक्य उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'mandukya-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>
